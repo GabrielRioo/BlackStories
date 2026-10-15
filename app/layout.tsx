@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
   title: 'O Que Aconteceu?',
   description: 'Enigmas multiplayer para jogar e investigar com amigos.',
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
   openGraph: {
     title: 'O Que Aconteceu?',
     description: 'Um enigma. Muitas perguntas.',

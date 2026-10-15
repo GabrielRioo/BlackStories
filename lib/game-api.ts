@@ -1,5 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { NarratorMode } from "./types";
+import catalog from "./catalog-data.json";
 
 export type Edition = {
   id: string;
@@ -16,6 +17,9 @@ export type RoomState = {
   code: string;
   mode: NarratorMode;
   hostId: string;
+  status: "lobby" | "playing" | "closed";
+  exhausted: boolean;
+  allowSeen: boolean;
   edition: { id: string; title: string; ageRating: number };
   members: Array<{
     id: string;
@@ -28,6 +32,10 @@ export type RoomState = {
     id: string;
     status: "playing" | "revealed" | "paused" | "exhausted";
     narratorId: string;
+    narratorName: string;
+    narratorLeftAt: string | null;
+    readyMemberIds: string[];
+    winnerId?: string | null;
     card: {
       id: string;
       number: number;
@@ -49,7 +57,11 @@ export type LibraryCard = {
   back_color: string;
 };
 
-export async function listEditions(sb: SupabaseClient) {
+export async function listEditions(_sb?: SupabaseClient | null) {
+  return catalog.map(({ cards: _cards, ...edition }) => edition) as Edition[];
+}
+
+export async function listEditionsFromSupabase(sb: SupabaseClient) {
   const { data, error } = await sb
     .from("editions")
     .select(
@@ -111,14 +123,50 @@ export async function postRoomMessage(
     .insert({ room_id: roomId, user_id: userId, body });
   if (error) throw error;
 }
-export async function listLibraryCards(sb: SupabaseClient, editionId: string) {
+const completedCardsKey = "black-stories:completed-cards";
+
+function completedCardIds() {
+  if (typeof window === "undefined") return new Set<string>();
+  try {
+    return new Set<string>(JSON.parse(localStorage.getItem(completedCardsKey) ?? "[]"));
+  } catch {
+    return new Set<string>();
+  }
+}
+
+export async function listLibraryCards(_sb: SupabaseClient | null, editionId: string) {
+  const completed = completedCardIds();
+  const edition = catalog.find((item) => item.id === editionId);
+  return (edition?.cards ?? []).map((card) => ({
+    id: card.id,
+    card_number: card.card_number,
+    title: card.title,
+    prompt: card.prompt,
+    completed: completed.has(card.id),
+    front_color: card.front_color,
+    back_color: card.back_color,
+  })) as LibraryCard[];
+}
+
+export async function listLibraryCardsFromSupabase(sb: SupabaseClient, editionId: string) {
   const { data, error } = await sb.rpc("list_library_cards", {
     p_edition_id: editionId,
   });
   if (error) throw error;
   return (data ?? []) as LibraryCard[];
 }
-export async function revealLibraryCard(sb: SupabaseClient, cardId: string) {
+export async function revealLibraryCard(_sb: SupabaseClient | null, cardId: string) {
+  const card = catalog.flatMap((edition) => edition.cards).find((item) => item.id === cardId);
+  if (!card) throw new Error("card_unavailable");
+  if (typeof window !== "undefined") {
+    const completed = completedCardIds();
+    completed.add(cardId);
+    localStorage.setItem(completedCardsKey, JSON.stringify([...completed]));
+  }
+  return card.solution;
+}
+
+export async function revealLibraryCardFromSupabase(sb: SupabaseClient, cardId: string) {
   const { data, error } = await sb.rpc("reveal_library_card", {
     p_card_id: cardId,
   });

@@ -1,11 +1,9 @@
 "use client";
 
-import { FormEvent, useEffect, useMemo, useState } from "react";
+import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { hasSupabase, supabaseBrowser } from "@/lib/supabase";
 import {
-  createGameRoom,
   getGameRoom,
-  joinGameRoom,
   listEditions,
   listEditorCards,
   listLibraryCards,
@@ -18,11 +16,16 @@ import {
 } from "@/lib/game-api";
 import type { ChatMessage, NarratorMode, Player } from "@/lib/types";
 import type { User } from "@supabase/supabase-js";
+import {
+  createP2PRoom,
+  joinP2PRoom,
+  resumeP2PRoom,
+  type P2PSession,
+} from "@/lib/p2p-game";
 
 type View =
   | "landing"
   | "auth"
-  | "email-sent"
   | "dashboard"
   | "library"
   | "create"
@@ -61,7 +64,7 @@ function Logo({
 }
 
 export default function Home() {
-  const [view, setView] = useState<View>("landing");
+  const [view, setView] = useState<View>("dashboard");
   const [flipped, setFlipped] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const [isNarrator, setIsNarrator] = useState(true);
@@ -71,75 +74,74 @@ export default function Home() {
   const [notes, setNotes] = useState("");
   const [toast, setToast] = useState("");
   const [mobilePanel, setMobilePanel] = useState<
-    "chat" | "notes" | "players" | null
+    "chat" | "notes" | "players" | "room" | null
   >(null);
   const [mobileAppMenu, setMobileAppMenu] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [displayName, setDisplayName] = useState("");
-  const [birthDate, setBirthDate] = useState("");
-  const [authMode, setAuthMode] = useState<"login" | "signup" | "recovery">(
-    "login",
-  );
+  const [authMode, setAuthMode] = useState<"login" | "recovery">("login");
   const [joinCode, setJoinCode] = useState("");
   const [winner, setWinner] = useState("");
-  const [authDialog, setAuthDialog] = useState<"age" | null>(null);
-  const [confirmationStatus, setConfirmationStatus] = useState<
-    "sending" | "sent" | "error"
-  >("sending");
-  const [confirmationError, setConfirmationError] = useState("");
   const [user, setUser] = useState<User | null>(null);
-  const [authLoading, setAuthLoading] = useState(hasSupabase);
   const [authSubmitting, setAuthSubmitting] = useState(false);
   const [editions, setEditions] = useState<Edition[]>([]);
   const [selectedEdition, setSelectedEdition] = useState("");
   const [room, setRoom] = useState<RoomState | null>(null);
   const [roomLoading, setRoomLoading] = useState(false);
+  const [p2pSession, setP2pSession] = useState<P2PSession | null>(null);
+  const [restoringRoom, setRestoringRoom] = useState(true);
+  const restoreStarted = useRef(false);
+  const [departureNotice, setDepartureNotice] = useState("");
   const [isAdmin, setIsAdmin] = useState(false);
   const sb = useMemo(() => supabaseBrowser(), []);
+  function applyProfileToInterface(name: string, avatar: string, birthDate = "") {
+    setUser((current) => ({
+      ...(current ?? { id: "local-player", is_anonymous: true }),
+      user_metadata: {
+        ...(current?.user_metadata ?? {}),
+        display_name: name,
+        avatar_icon: avatar,
+        birth_date: birthDate,
+      },
+    }) as User);
+  }
   useEffect(() => {
-    if (!sb) return;
-    let active = true;
-    sb.auth.getSession().then(({ data }) => {
-      if (!active) return;
-      setUser(data.session?.user ?? null);
-      if (data.session) setView("dashboard");
-      setAuthLoading(false);
-    });
-    const {
-      data: { subscription },
-    } = sb.auth.onAuthStateChange((event, session) => {
-      if (!active) return;
-      setUser(session?.user ?? null);
-      setAuthLoading(false);
-      if (event === "PASSWORD_RECOVERY") {
-        setAuthMode("recovery");
-        setView("auth");
-      } else if (event === "SIGNED_OUT") {
-        setRoom(null);
-        setView("landing");
-      } else if (event === "SIGNED_IN" && session) {
-        // SIGNED_IN can fire again when a hidden tab regains focus.
-        setView((current) =>
-          current === "landing" ||
-          current === "auth" ||
-          current === "email-sent"
-            ? "dashboard"
-            : current,
-        );
+    try {
+      const saved = JSON.parse(localStorage.getItem("black-stories:player-profile") ?? "null");
+      if (saved?.avatar || saved?.name) {
+        applyProfileToInterface(saved.name ?? "Você", saved.avatar ?? avatarChoices[0].id, saved.birthDate ?? "");
       }
-    });
-    return () => {
-      active = false;
-      subscription.unsubscribe();
-    };
-  }, [sb]);
+    } catch {}
+  }, []);
   useEffect(() => {
-    if (!sb || !user || view !== "create") return;
+    if (restoreStarted.current) return;
+    restoreStarted.current = true;
+    void resumeP2PRoom({
+      onState: setRoom,
+      onChat: setChat,
+      onError: notify,
+    }).then((session) => {
+      if (!session) return;
+      setP2pSession(session);
+      setUser({
+        id: session.identity.id,
+        user_metadata: {
+          display_name: session.identity.name,
+          avatar_icon: session.identity.avatarUrl,
+        },
+      } as unknown as User);
+      setView("game");
+    }).catch((error: Error) => {
+      notify(gameError(error.message));
+      setView("game");
+    }).finally(() => setRestoringRoom(false));
+  }, []);
+  useEffect(() => {
+    if (view !== "create") return;
     loadAvailableEditions();
   }, [sb, user, view]);
   useEffect(() => {
-    if (!sb || !user) {
+    if (p2pSession || !sb || !user) {
       setIsAdmin(false);
       return;
     }
@@ -148,12 +150,13 @@ export default function Home() {
       .eq("id", user.id)
       .maybeSingle()
       .then(({ data }) => setIsAdmin(data?.is_admin === true));
-  }, [sb, user]);
+  }, [sb, user, p2pSession]);
   useEffect(() => {
-    if (!sb || !room?.id) return;
+    if (p2pSession || !sb || !room?.id) return;
     refreshChat(room.id);
     const channel = sb
       .channel(`room:${room.id}`)
+      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "rooms", filter: `id=eq.${room.id}` }, () => refreshRoom(room.id))
       .on(
         "postgres_changes",
         {
@@ -188,13 +191,12 @@ export default function Home() {
     return () => {
       sb.removeChannel(channel);
     };
-  }, [sb, room?.id]);
+  }, [sb, room?.id, p2pSession]);
   function notify(text: string) {
     setToast(text);
     setTimeout(() => setToast(""), 2800);
   }
   async function loadAvailableEditions() {
-    if (!sb) return;
     try {
       const data = await listEditions(sb);
       setEditions(data);
@@ -208,24 +210,11 @@ export default function Home() {
   }
   async function authenticate(e: FormEvent) {
     e.preventDefault();
-    if (authMode === "signup") {
-      setAuthDialog("age");
-      return;
-    }
     await performAuthentication();
   }
-  async function performAuthentication(adultConfirmed?: boolean) {
-    const registering = authMode === "signup";
-    setAuthDialog(null);
-    if (registering) {
-      setConfirmationStatus("sending");
-      setConfirmationError("");
-      setView("email-sent");
-    }
+  async function performAuthentication() {
     if (!sb) {
-      if (registering) setConfirmationStatus("sent");
-      else setView("dashboard");
-      return;
+      return notify("Configure o Supabase para acessar a administração.");
     }
     setAuthSubmitting(true);
     if (authMode === "recovery") {
@@ -237,49 +226,28 @@ export default function Home() {
       setView("dashboard");
       return notify("Senha atualizada com sucesso.");
     }
-    const result = registering
-      ? await sb.auth.signUp({
-          email,
-          password,
-          options: {
-            data: {
-              display_name: displayName.trim(),
-              birth_date: birthDate,
-              is_adult_confirmed: adultConfirmed === true,
-            },
-            emailRedirectTo: location.origin,
-          },
-        })
-      : await sb.auth.signInWithPassword({ email, password });
+    const result = await sb.auth.signInWithPassword({ email, password });
     setAuthSubmitting(false);
     if (result.error) {
-      const message = authErrorMessage(result.error.message);
-      if (registering) {
-        setConfirmationError(message);
-        setConfirmationStatus("error");
-        return;
-      }
-      return notify(message);
+      return notify(authErrorMessage(result.error.message));
     }
-    if (registering) {
-      setPassword("");
-      setAuthMode("login");
-      setConfirmationStatus("sent");
-    } else setView("dashboard");
-  }
-  async function resendConfirmation() {
-    if (!sb) return;
-    setConfirmationStatus("sending");
-    setConfirmationError("");
-    const { error } = await sb.auth.resend({
-      type: "signup",
-      email,
-      options: { emailRedirectTo: location.origin },
-    });
-    if (error) {
-      setConfirmationError(authErrorMessage(error.message));
-      setConfirmationStatus("error");
-    } else setConfirmationStatus("sent");
+    const { data: profile } = await sb
+      .from("profiles")
+      .select("is_admin")
+      .eq("id", result.data.user.id)
+      .maybeSingle();
+    if (profile?.is_admin !== true) {
+      await sb.auth.signOut();
+      const guestName = `Investigador ${Math.floor(1000 + Math.random() * 9000)}`;
+      const { data } = await sb.auth.signInAnonymously({
+        options: { data: { display_name: guestName, birth_date: "1900-01-01", avatar_icon: "icon:detective" } },
+      });
+      setUser(data.user);
+      return notify("Esta conta não tem permissão de administrador.");
+    }
+    setPassword("");
+    setIsAdmin(true);
+    setView("dashboard");
   }
   async function resetPassword() {
     if (!sb) return notify("Configure o Supabase para recuperar a senha.");
@@ -297,14 +265,34 @@ export default function Home() {
     if (sb) {
       const { error } = await sb.auth.signOut();
       if (error) return notify(authErrorMessage(error.message));
+      const guestName = `Investigador ${Math.floor(1000 + Math.random() * 9000)}`;
+      const { data } = await sb.auth.signInAnonymously({
+        options: {
+          data: {
+            display_name: guestName,
+            birth_date: "1900-01-01",
+            avatar_icon: "icon:detective",
+          },
+        },
+      });
+      setUser(data.user);
     }
-    setUser(null);
     setView("landing");
   }
   async function refreshRoom(id: string) {
     if (!sb) return;
     try {
-      setRoom(await getGameRoom(sb, id));
+      const nextRoom = await getGameRoom(sb, id);
+      setRoom((current) => {
+        if (current?.id === nextRoom.id) {
+          const removed = current.members.find((member) => !nextRoom.members.some((next) => next.id === member.id));
+          if (removed && current.round?.narratorId !== removed.id) {
+            setDepartureNotice(`Investigador ${removed.name} foi mandado embora.`);
+            setTimeout(() => setDepartureNotice(""), 4500);
+          }
+        }
+        return nextRoom;
+      });
     } catch (error: any) {
       notify(gameError(error.message));
     }
@@ -318,7 +306,6 @@ export default function Home() {
     }
   }
   async function createRoom() {
-    if (!sb) return notify("O Supabase não está configurado.");
     let editionId = selectedEdition;
     if (!editionId) {
       try {
@@ -333,10 +320,21 @@ export default function Home() {
     if (!editionId) return notify("Nenhuma edição publicada foi encontrada.");
     setRoomLoading(true);
     try {
-      const created = await createGameRoom(sb, editionId, mode);
-      await refreshRoom(created.id);
+      const session = await createP2PRoom(editionId, mode, {
+        onState: setRoom,
+        onChat: setChat,
+        onError: notify,
+      });
+      setP2pSession(session);
+      setUser({
+        id: session.identity.id,
+        user_metadata: {
+          display_name: session.identity.name,
+          avatar_icon: session.identity.avatarUrl,
+        },
+      } as unknown as User);
       setView("game");
-      notify(`Sala criada · código ${created.code}`);
+      notify(`Sala criada · código ${session.roomId}`);
     } catch (error: any) {
       notify(gameError(error.message));
     } finally {
@@ -347,11 +345,21 @@ export default function Home() {
     e.preventDefault();
     if (joinCode.length !== 6)
       return notify("Digite um código válido de 6 caracteres");
-    if (!sb) return;
     setRoomLoading(true);
     try {
-      const id = await joinGameRoom(sb, joinCode);
-      await refreshRoom(id);
+      const session = await joinP2PRoom(joinCode, {
+        onState: setRoom,
+        onChat: setChat,
+        onError: notify,
+      });
+      setP2pSession(session);
+      setUser({
+        id: session.identity.id,
+        user_metadata: {
+          display_name: session.identity.name,
+          avatar_icon: session.identity.avatarUrl,
+        },
+      } as unknown as User);
       setView("game");
       notify("Você entrou na sala");
     } catch (error: any) {
@@ -363,20 +371,104 @@ export default function Home() {
   async function sendMessage(e: FormEvent) {
     e.preventDefault();
     const body = message.trim();
-    if (!body || !sb || !room || !user) return;
+    if (!body || !room || !user) return;
     setMessage("");
     try {
-      await postRoomMessage(sb, room.id, user.id, body);
-      await refreshChat(room.id);
+      if (p2pSession) await p2pSession.sendChat(body);
+      else if (sb) {
+        await postRoomMessage(sb, room.id, user.id, body);
+        await refreshChat(room.id);
+      }
     } catch (error: any) {
       setMessage(body);
       notify(gameError(error.message));
     }
   }
-  function finish(action: "solved" | "skip") {
-    if (action === "solved" && mode === "winner" && !winner)
+  async function startRoom(allowSeen = false) {
+    if (!room || roomLoading) return;
+    setRoomLoading(true);
+    try {
+      if (p2pSession) {
+        await p2pSession.command({ type: "start", allowSeen });
+        return;
+      }
+      if (!sb) return;
+      const { error } = await sb.rpc("start_game_room", {
+        p_room_id: room.id,
+        p_members: room.members.map((member) => member.id),
+        p_allow_seen: allowSeen,
+      });
+      if (error) throw error;
+      setFlipped(false);
+      setWinner("");
+      await refreshRoom(room.id);
+    } catch (error: any) {
+      notify(gameError(error.message));
+      await refreshRoom(room.id);
+    } finally {
+      setRoomLoading(false);
+    }
+  }
+  async function leaveRoom() {
+    if (!room) return setView("dashboard");
+    const leavingRoom = room;
+    setRoomLoading(true);
+    try {
+      if (p2pSession) {
+        await p2pSession.leave();
+        setP2pSession(null);
+        setRoom(null);
+        setView("dashboard");
+        return;
+      }
+      if (!sb) return setView("dashboard");
+      const { error } = await sb.rpc("leave_game_room", { p_room_id: leavingRoom.id });
+      if (error) throw error;
+      setRoom(null);
+      setView("dashboard");
+    } catch (error: any) {
+      notify(gameError(error.message));
+    } finally {
+      setRoomLoading(false);
+    }
+  }
+  async function markSolutionSeen() {
+    if (!room?.round) return;
+    if (p2pSession) {
+      const key = "black-stories:completed-cards";
+      const completed = new Set<string>(JSON.parse(localStorage.getItem(key) ?? "[]"));
+      completed.add(room.round.card.id);
+      localStorage.setItem(key, JSON.stringify([...completed]));
+      return;
+    }
+    if (!sb) return;
+    const { error } = await sb.rpc("mark_round_solution_seen", { p_round_id: room.round.id });
+    if (error) throw error;
+  }
+  async function resolveDepartedNarrator() {
+    if (!room) return;
+    if (p2pSession) {
+      await p2pSession.command({ type: "resolve-narrator" });
+      return;
+    }
+    if (!sb) return;
+    const { error } = await sb.rpc("resolve_departed_narrator", { p_room_id: room.id });
+    if (error) return notify(gameError(error.message));
+    setFlipped(false);
+    await refreshRoom(room.id);
+  }
+  async function finish(action: "solved" | "skip") {
+    if (action === "solved" && room?.mode === "winner" && !winner)
       return notify("Selecione quem acertou o enigma");
-    if (!sb || !room?.round) return notify("A rodada ainda está carregando.");
+    if (!room?.round) return notify("A rodada ainda está carregando.");
+    if (p2pSession) {
+      await p2pSession.command({ type: "finish", action, winnerId: winner || null });
+      setRevealed(action === "solved");
+      setFlipped(false);
+      setWinner("");
+      return;
+    }
+    if (!sb) return;
     sb.rpc("finish_round", {
       target_round: room.round.id,
       action,
@@ -384,7 +476,8 @@ export default function Home() {
     }).then(({ error }) => {
       if (error) return notify(gameError(error.message));
       setRevealed(action === "solved");
-      setFlipped(action === "solved");
+      setFlipped(false);
+      setWinner("");
       refreshRoom(room.id);
       notify(
         action === "solved"
@@ -393,15 +486,14 @@ export default function Home() {
       );
     });
   }
-  if (authLoading)
+  async function readyForNextRound() {
+    if (!p2pSession || !room?.round) return;
+    await p2pSession.command({ type: "ready", roundId: room.round.id });
+  }
+  if (restoringRoom)
     return (
-      <main className="center-page">
-        <div className="auth-card">
-          <Logo />
-          <p className="eyebrow">
-            <span /> CARREGANDO SESSÃO
-          </p>
-        </div>
+      <main className="app-shell">
+        <section className="game-page game-loading"><p>Reconectando à partida…</p></section>
       </main>
     );
   if (view === "landing")
@@ -417,26 +509,10 @@ export default function Home() {
         setEmail={setEmail}
         password={password}
         setPassword={setPassword}
-        displayName={displayName}
-        setDisplayName={setDisplayName}
-        birthDate={birthDate}
-        setBirthDate={setBirthDate}
         authenticate={authenticate}
         resetPassword={resetPassword}
         submitting={authSubmitting}
         setView={setView}
-        authDialog={authDialog}
-        confirmAge={(isAdult: boolean) => performAuthentication(isAdult)}
-      />
-    );
-  if (view === "email-sent")
-    return (
-      <EmailSent
-        email={email}
-        status={confirmationStatus}
-        error={confirmationError}
-        resend={resendConfirmation}
-        backToLogin={() => setView("auth")}
       />
     );
   return (
@@ -536,7 +612,7 @@ export default function Home() {
         />
       )}{" "}
       {view === "profile" && (
-        <Profile user={user} notify={notify} signOut={signOut} />
+        <Profile user={user} notify={notify} signOut={signOut} setView={setView} onProfileSaved={applyProfileToInterface} />
       )}{" "}
       {view === "admin" && <Admin notify={notify} />}{" "}
       {view === "game" && (
@@ -557,6 +633,13 @@ export default function Home() {
             notes,
             setNotes,
             finish,
+            readyForNextRound,
+            startRoom,
+            leaveRoom,
+            markSolutionSeen,
+            resolveDepartedNarrator,
+            departureNotice,
+            roomLoading,
             mobilePanel,
             setMobilePanel,
             setView,
@@ -584,7 +667,7 @@ function Landing({
       <nav className="nav-shell">
         <Logo />
         <button className="nav-login" onClick={() => setView("auth")}>
-          ENTRAR
+          ADMIN
         </button>
       </nav>
       <section className="hero-shell">
@@ -602,10 +685,10 @@ function Landing({
             realmente aconteceu.
           </p>
           <div className="hero-actions">
-            <button className="button-primary" onClick={() => setView("auth")}>
+            <button className="button-primary" onClick={() => setView("create")}>
               CRIAR UMA SALA <span>→</span>
             </button>
-            <button className="button-link" onClick={() => setView("auth")}>
+            <button className="button-link" onClick={() => setView("join")}>
               ENTRAR COM CÓDIGO
             </button>
           </div>
@@ -712,40 +795,12 @@ function Auth(p: any) {
       <div className="auth-card">
         <Logo />
         <p className="eyebrow">
-          <span /> {recovery ? "NOVA SENHA" : "IDENTIFIQUE-SE"}
+          <span /> {recovery ? "NOVA SENHA" : "ACESSO RESTRITO"}
         </p>
         <h2>
-          {recovery
-            ? "Proteja sua conta."
-            : p.authMode === "login"
-              ? "Continue a investigação."
-              : "Crie seu perfil."}
+          {recovery ? "Proteja sua conta." : "Administração."}
         </h2>
         <form onSubmit={p.authenticate}>
-          {p.authMode === "signup" && (
-            <>
-              <label>
-                Nome de exibição
-                <input
-                  required
-                  minLength={2}
-                  maxLength={40}
-                  value={p.displayName}
-                  onChange={(e: any) => p.setDisplayName(e.target.value)}
-                  placeholder="Como devemos chamar você?"
-                />
-              </label>
-              <label>
-                Data de nascimento
-                <input
-                  required
-                  type="date"
-                  value={p.birthDate}
-                  onChange={(e: any) => p.setBirthDate(e.target.value)}
-                />
-              </label>
-            </>
-          )}
           {!recovery && (
             <label>
               E-mail
@@ -778,9 +833,7 @@ function Auth(p: any) {
               ? "AGUARDE…"
               : recovery
                 ? "SALVAR NOVA SENHA"
-                : p.authMode === "login"
-                  ? "ENTRAR"
-                  : "CRIAR CONTA"}
+                : "ENTRAR"}
           </button>
         </form>
         {p.authMode === "login" && (
@@ -793,17 +846,9 @@ function Auth(p: any) {
           </button>
         )}
         {!recovery && (
-          <button
-            type="button"
-            className="text-action"
-            onClick={() =>
-              p.setAuthMode(p.authMode === "login" ? "signup" : "login")
-            }
-          >
-            {p.authMode === "login"
-              ? "Ainda não tem conta? Criar perfil"
-              : "Já possui conta? Entrar"}
-          </button>
+          <p className="demo-note">
+            Somente administradores precisam entrar. O jogo é aberto aos jogadores.
+          </p>
         )}
         {!hasSupabase && (
           <p className="demo-note">
@@ -811,163 +856,16 @@ function Auth(p: any) {
           </p>
         )}
       </div>
-      {p.authDialog === "age" && (
-        <AuthDialog
-          eyebrow="CLASSIFICAÇÃO ETÁRIA"
-          title="Você tem 18 anos ou mais?"
-          text="Sua resposta protege edições com conteúdo adulto. Você ainda poderá jogar todas as edições adequadas à sua idade."
-        >
-          <button
-            className="button-primary full"
-            onClick={() => p.confirmAge(true)}
-          >
-            SIM, TENHO 18 ANOS OU MAIS
-          </button>
-          <button
-            className="dialog-secondary"
-            onClick={() => p.confirmAge(false)}
-          >
-            NÃO, SOU MENOR DE 18
-          </button>
-        </AuthDialog>
-      )}
     </section>
   );
 }
 
-function EmailSent({
-  email,
-  status,
-  error,
-  resend,
-  backToLogin,
-}: {
-  email: string;
-  status: "sending" | "sent" | "error";
-  error: string;
-  resend: () => void;
-  backToLogin: () => void;
-}) {
-  const sending = status === "sending";
-  const failed = status === "error";
-  return (
-    <section className="center-page email-sent-page">
-      <div className="email-sent-card">
-        <span className="email-seal">{sending ? "…" : failed ? "!" : "✉"}</span>
-        <p className="eyebrow">
-          <span />{" "}
-          {sending
-            ? "CRIANDO SUA CONTA"
-            : failed
-              ? "NÃO FOI POSSÍVEL ENVIAR"
-              : "AGUARDANDO CONFIRMAÇÃO"}
-        </p>
-        <h2>
-          {sending ? (
-            <>
-              Enviando seu
-              <br />
-              <em>e-mail.</em>
-            </>
-          ) : failed ? (
-            <>
-              Revise seu
-              <br />
-              <em>cadastro.</em>
-            </>
-          ) : (
-            <>
-              Confirme seu
-              <br />
-              <em>e-mail.</em>
-            </>
-          )}
-        </h2>
-        {failed ? (
-          <p className="email-error" role="alert">
-            {error}
-          </p>
-        ) : (
-          <>
-            <p>
-              {sending
-                ? "Estamos preparando o link de confirmação para"
-                : "O link de confirmação foi enviado para"}
-            </p>
-            <strong>{email}</strong>
-          </>
-        )}
-        {!sending && !failed && (
-          <div className="email-steps">
-            <span>01</span>
-            <p>Abra o e-mail enviado pelo Supabase.</p>
-            <span>02</span>
-            <p>Clique no link de confirmação.</p>
-            <span>03</span>
-            <p>Você voltará para cá já conectado.</p>
-          </div>
-        )}
-        {sending && (
-          <div className="sending-bar" aria-label="Enviando e-mail" />
-        )}
-        {failed ? (
-          <button className="button-primary full" onClick={backToLogin}>
-            VOLTAR E CORRIGIR
-          </button>
-        ) : (
-          !sending && (
-            <>
-              <button className="button-primary full" onClick={backToLogin}>
-                VOLTAR PARA O LOGIN
-              </button>
-              <button className="text-action" onClick={resend}>
-                Não recebeu? Reenviar e-mail
-              </button>
-            </>
-          )
-        )}
-      </div>
-    </section>
-  );
-}
-
-function AuthDialog({
-  eyebrow,
-  title,
-  text,
-  children,
-}: {
-  eyebrow: string;
-  title: string;
-  text: React.ReactNode;
-  children: React.ReactNode;
-}) {
-  return (
-    <div
-      className="dialog-backdrop"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="auth-dialog-title"
-    >
-      <div className="dialog-card">
-        <span className="dialog-symbol">?</span>
-        <p className="eyebrow">
-          <span /> {eyebrow}
-        </p>
-        <h3 id="auth-dialog-title">{title}</h3>
-        <p className="dialog-copy">{text}</p>
-        <div className="dialog-actions">{children}</div>
-      </div>
-    </div>
-  );
-}
 function Dashboard({ setView }: { setView: (v: View) => void }) {
   const sb = useMemo(() => supabaseBrowser(), []);
   const [items, setItems] = useState<
     Array<Edition & { completed: number; total: number }>
   >([]);
   useEffect(() => {
-    if (!sb) return;
     listEditions(sb)
       .then(async (editions) => {
         const result = await Promise.all(
@@ -1093,7 +991,6 @@ function Library({ notify }: { notify: (text: string) => void }) {
   const completed = cards.filter((card) => card.completed).length;
 
   useEffect(() => {
-    if (!sb) return;
     listEditions(sb)
       .then((items) => {
         setLibraryEditions(items);
@@ -1102,7 +999,7 @@ function Library({ notify }: { notify: (text: string) => void }) {
       .catch((error: any) => notify(gameError(error.message)));
   }, [sb]);
   useEffect(() => {
-    if (!sb || !editionId) return;
+    if (!editionId) return;
     setLoading(true);
     setSelectedId("");
     setSolution(null);
@@ -1114,7 +1011,7 @@ function Library({ notify }: { notify: (text: string) => void }) {
   }, [sb, editionId]);
 
   async function reveal() {
-    if (!sb || !selected) return;
+    if (!selected) return;
     try {
       const answer = await revealLibraryCard(sb, selected.id);
       setSolution(answer);
@@ -1308,7 +1205,7 @@ function CreateRoom({
               </button>
             ))
           ) : (
-            <p>Nenhuma edição publicada. Execute a migração 002.</p>
+            <p>Nenhuma edição publicada foi encontrada.</p>
           )}
           <label className="confirm">
             <input type="checkbox" /> Confirmo que todos atendem à classificação
@@ -1381,7 +1278,39 @@ function JoinRoom({ joinCode, setJoinCode, joinRoom, setView, loading }: any) {
 }
 
 function Game(p: any) {
+  const [confirmedGroup, setConfirmedGroup] = useState("");
+  const [confirmReveal, setConfirmReveal] = useState(false);
+  const [revealingToEveryone, setRevealingToEveryone] = useState(false);
   const room: RoomState | null = p.room;
+  const round = room?.round;
+  const [graceSeconds, setGraceSeconds] = useState(30);
+  useEffect(() => {
+    const leftAt = room?.round?.narratorLeftAt;
+    if (!leftAt) { setGraceSeconds(30); return; }
+    let finished = false;
+    const tick = () => {
+      const remaining = Math.max(0, Math.ceil((new Date(leftAt).getTime() + 30000 - Date.now()) / 1000));
+      setGraceSeconds(remaining);
+      if (remaining === 0 && !finished) { finished = true; p.resolveDepartedNarrator(); }
+    };
+    tick();
+    const timer = setInterval(tick, 250);
+    return () => clearInterval(timer);
+  }, [room?.round?.id, room?.round?.narratorLeftAt]);
+  useEffect(() => {
+    if (round?.status === "revealed" && round.card.id) {
+      try {
+        const key = "black-stories:completed-cards";
+        const completed = new Set<string>(JSON.parse(localStorage.getItem(key) ?? "[]"));
+        completed.add(round.card.id);
+        localStorage.setItem(key, JSON.stringify([...completed]));
+      } catch {}
+    }
+  }, [round?.id, round?.status]);
+  useEffect(() => {
+    setConfirmReveal(false);
+    setRevealingToEveryone(false);
+  }, [round?.id]);
   if (!room)
     return (
       <section className="game-page game-loading">
@@ -1396,15 +1325,11 @@ function Game(p: any) {
     online: true,
     isHost: x.isHost,
   }));
-  const round = room?.round;
-  if (!round)
-    return (
-      <section className="game-page game-loading">
-        <p>Preparando o próximo enigma…</p>
-      </section>
-    );
-  const card = round.card;
-  const isNarrator = p.user?.id === round.narratorId;
+  const groupKey = JSON.stringify(room.members.map((member) => [member.id, member.joinedAt]));
+  const card = round?.card;
+  const isNarrator = p.user?.id === round?.narratorId;
+  const readyMemberIds = round?.readyMemberIds ?? [];
+  const isReadyForNextRound = Boolean(p.user?.id && readyMemberIds.includes(p.user.id));
   const roomCode = room.code;
   const inviteUrl = `${location.origin}?room=${roomCode}`;
   async function copyCode() {
@@ -1427,10 +1352,44 @@ function Game(p: any) {
     await navigator.clipboard?.writeText(inviteUrl);
     p.notify("Link do convite copiado");
   }
+  if (!round || !card) return (
+    <section className="lobby-page">
+      <div className="lobby-heading">
+        <p className="eyebrow"><span /> SALA DE ESPERA</p>
+        <h1>{room.exhausted ? <>Histórias <em>esgotadas.</em></> : <>A mesa está <em>quase pronta.</em></>}</h1>
+        <p>{room.exhausted ? "Todo mundo desta sala já conhece pelo menos uma das histórias restantes." : "Convide o grupo e comece quando todos estiverem por aqui."}</p>
+      </div>
+      <div className="lobby-grid">
+        <article className="lobby-room-card">
+          <span className="lobby-card-number" aria-hidden="true">?</span>
+          <p className="section-kicker">{room.edition.title}</p>
+          <div className="lobby-code-block"><span>CÓDIGO DA SALA</span><strong>{roomCode}</strong></div>
+          <div className="lobby-share-actions"><button className="button-primary" onClick={shareInvite}>ENVIAR CONVITE <span>↗</span></button><button className="button-link" onClick={copyCode}>COPIAR CÓDIGO</button></div>
+          <small>Compartilhe o código ou envie o link para seus amigos.</small>
+        </article>
+        <article className="lobby-party-card">
+          <header><div><p className="section-kicker">INVESTIGADORES</p><h2>Na sala</h2></div><strong>{String(room.members.length).padStart(2, "0")}</strong></header>
+          <div className="lobby-member-list">{room.members.map((member) => <div className="lobby-member" key={member.id}><span className="lobby-member-avatar"><AvatarIcon value={member.avatarUrl} fallbackName={member.name} /><i /></span><div><b>{member.name}</b><small>{member.isHost ? "ANFITRIÃO" : "INVESTIGADOR"}</small></div>{member.id === p.user?.id && <em>VOCÊ</em>}</div>)}</div>
+          <p className="lobby-live"><i /> A sala atualiza quando alguém entra</p>
+        </article>
+      </div>
+      {room.exhausted && <p role="status">Não é possível iniciar outra rodada com histórias inéditas para todos nesta edição. As cartas restantes já tiveram a resposta vista por alguém do grupo ou já foram jogadas nesta sala. O anfitrião pode continuar com histórias conhecidas.</p>}
+      {p.user?.id === room.hostId ? <>
+        <div className="lobby-host-copy"><div><p className="section-kicker">PARA O ANFITRIÃO</p><h2>{room.exhausted ? "Como deseja continuar?" : "Todos chegaram?"}</h2></div><p>Ao começar, vamos comparar o histórico de todos e separar apenas histórias inéditas para o grupo.</p></div>
+        <label className="lobby-confirm"><input type="checkbox" checked={confirmedGroup === groupKey} onChange={(event) => setConfirmedGroup(event.target.checked ? groupKey : "")} /><span><strong>Sim, todos já estão na sala</strong><small>A confirmação será desmarcada se outro participante entrar.</small></span></label>
+        {room.members.length < 2 && <p className="lobby-warning">Convide pelo menos um amigo para começar.</p>}
+        <div className="lobby-start-actions">
+          <button className="button-primary" disabled={p.roomLoading || room.members.length < 2 || confirmedGroup !== groupKey} onClick={() => p.startRoom(false)}>{p.roomLoading ? "VERIFICANDO…" : room.exhausted ? "VERIFICAR NOVAMENTE" : "COMEÇAR PARTIDA"}<span>→</span></button>
+          {room.exhausted && <button className="button-link" disabled={p.roomLoading || room.members.length < 2 || confirmedGroup !== groupKey} onClick={() => p.startRoom(true)}>COMEÇAR MESMO ASSIM</button>}
+        </div>
+      </> : <div className="lobby-waiting"><span className="lobby-pulse" /><div><p className="section-kicker">AGUARDANDO</p><h2>O anfitrião inicia a partida</h2><p>Assim que todos estiverem prontos, o jogo começa automaticamente para você.</p></div></div>}
+      <button className="lobby-leave" onClick={p.leaveRoom} disabled={p.roomLoading}>← SAIR DA SALA</button>
+    </section>
+  );
   return (
     <section className="game-page">
       <header className="game-top">
-        <span className="game-top-spacer" aria-hidden="true" />
+        <div className="game-brand"><Logo compact /></div>
         <div className="room-share-actions">
           <b>SALA {roomCode}</b>
           <button
@@ -1449,7 +1408,8 @@ function Game(p: any) {
           </span>
           <button
             className="leave-room-button"
-            onClick={() => p.setView("dashboard")}
+            onClick={p.leaveRoom}
+            disabled={p.roomLoading}
           >
             SAIR DA SALA
           </button>
@@ -1475,7 +1435,12 @@ function Game(p: any) {
                     : "INVESTIGADOR"}
               </small>
             </div>
-            {x.id === p.user?.id && <em>VOCÊ</em>}
+            <span className="player-statuses">
+              {round?.status === "revealed" && readyMemberIds.includes(x.id) && (
+                <em className="player-ready">PRONTO ✓</em>
+              )}
+              {x.id === p.user?.id && <em>VOCÊ</em>}
+            </span>
           </div>
         ))}
       </aside>
@@ -1491,11 +1456,28 @@ function Game(p: any) {
         </div>
         <MysteryCard
           card={card as typeof demoCard}
-          flipped={p.flipped}
+          flipped={round?.status === "revealed" || p.flipped}
           canFlip={isNarrator || round?.status === "revealed"}
-          onFlip={() => p.setFlipped(!p.flipped)}
+          onFlip={async () => {
+            if (isNarrator && !p.flipped) {
+              try { await p.markSolutionSeen(); } catch (error: any) { return p.notify(gameError(error.message)); }
+            }
+            p.setFlipped(!p.flipped);
+          }}
         />
-        {isNarrator ? (
+        {round?.status === "revealed" ? (
+          <div className="round-ready" role="status">
+            <p>A resposta foi revelada para todos.</p>
+            <strong>{readyMemberIds.length} DE {room.members.length} PRONTOS PARA A PRÓXIMA</strong>
+            <button
+              className="button-primary"
+              disabled={isReadyForNextRound}
+              onClick={p.readyForNextRound}
+            >
+              {isReadyForNextRound ? "AGUARDANDO OS DEMAIS…" : "ESTOU PRONTO →"}
+            </button>
+          </div>
+        ) : isNarrator ? (
           <>
             <p className="narrator-tip">
               Somente você pode ver a resposta. Gire a carta quando precisar.
@@ -1504,7 +1486,7 @@ function Game(p: any) {
               <button onClick={() => p.finish("skip")}>PULAR CARTA</button>
               <button
                 className="button-primary"
-                onClick={() => p.finish("solved")}
+                onClick={() => setConfirmReveal(true)}
               >
                 REVELAR E CONCLUIR
               </button>
@@ -1581,7 +1563,43 @@ function Game(p: any) {
           </>
         )}
       </aside>
+      {p.mobilePanel === "room" && <aside className="mobile-room-panel"><button className="mobile-panel-close" onClick={() => p.setMobilePanel(null)}>← VOLTAR AO JOGO</button><p className="section-kicker">CÓDIGO DA SALA</p><strong>{roomCode}</strong><button className="button-primary" onClick={shareInvite}>ENVIAR CONVITE</button><button className="button-link" onClick={copyCode}>COPIAR CÓDIGO</button></aside>}
+      {confirmReveal && round.status === "playing" && isNarrator && (
+        <div className="dialog-backdrop" role="presentation">
+          <section className="dialog-card reveal-confirmation" role="alertdialog" aria-modal="true" aria-labelledby="reveal-confirmation-title">
+            <span className="dialog-symbol" aria-hidden="true">?</span>
+            <p className="section-kicker">CONFIRMAR REVELAÇÃO</p>
+            <h3 id="reveal-confirmation-title">Tem certeza?</h3>
+            <p className="dialog-copy">
+              Isso mostrará a resposta para todos os jogadores e concluirá esta rodada. Para consultar a resposta somente você, cancele e clique ou toque sobre a carta.
+            </p>
+            <div className="dialog-actions">
+              <button
+                className="button-primary"
+                disabled={revealingToEveryone}
+                onClick={async () => {
+                  setRevealingToEveryone(true);
+                  try {
+                    await p.finish("solved");
+                    setConfirmReveal(false);
+                  } finally {
+                    setRevealingToEveryone(false);
+                  }
+                }}
+              >
+                {revealingToEveryone ? "REVELANDO…" : "REVELAR PARA TODOS"}
+              </button>
+              <button className="dialog-secondary" disabled={revealingToEveryone} onClick={() => setConfirmReveal(false)}>
+                CANCELAR
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
+      {round.status === "paused" && round.narratorLeftAt && <div className="narrator-away-overlay" role="alert"><div className="narrator-away-card"><span className="away-mark">!</span><p className="section-kicker">PARTIDA PAUSADA</p><h2>Investigador {round.narratorName} foi mandado embora.</h2><p>O narrador tem 30 segundos para retornar e continuar de onde parou.</p><strong>{String(graceSeconds).padStart(2, "0")}</strong><small>AGUARDE</small></div></div>}
+      {p.departureNotice && <div className="departure-popup" role="status"><span>!</span><p>{p.departureNotice}</p></div>}
       <nav className="mobile-game-nav">
+        <button onClick={() => p.setMobilePanel(p.mobilePanel === "room" ? null : "room")}>SALA</button>
         <button
           onClick={() =>
             p.setMobilePanel(p.mobilePanel === "players" ? null : "players")
@@ -1611,10 +1629,14 @@ function Profile({
   user,
   notify,
   signOut,
+  setView,
+  onProfileSaved,
 }: {
   user: User | null;
   notify: (s: string) => void;
   signOut: () => void;
+  setView: (v: View) => void;
+  onProfileSaved: (name: string, avatar: string, birthDate?: string) => void;
 }) {
   const sb = useMemo(() => supabaseBrowser(), []);
   const [name, setName] = useState(user?.user_metadata?.display_name ?? "Você");
@@ -1626,6 +1648,17 @@ function Profile({
   );
   const [saving, setSaving] = useState(false);
   useEffect(() => {
+    if (user?.is_anonymous || !user) {
+      try {
+        const saved = JSON.parse(localStorage.getItem("black-stories:player-profile") ?? "null");
+        if (saved) {
+          setName(saved.name ?? "Você");
+          setBirthDate(saved.birthDate ?? "");
+          setAvatar(saved.avatar ?? avatarChoices[0].id);
+        }
+      } catch {}
+      return;
+    }
     if (!sb || !user) return;
     sb.from("profiles")
       .select("display_name,birth_date,avatar_url")
@@ -1641,7 +1674,15 @@ function Profile({
   }, [sb, user]);
   async function save(e: FormEvent) {
     e.preventDefault();
-    if (!sb || !user) return notify("Perfil atualizado no modo demonstração");
+    if (user?.is_anonymous || !user || !sb) {
+      const savedName = name.trim();
+      localStorage.setItem(
+        "black-stories:player-profile",
+        JSON.stringify({ name: savedName, birthDate, avatar }),
+      );
+      onProfileSaved(savedName, avatar, birthDate);
+      return notify("Perfil salvo neste dispositivo");
+    }
     setSaving(true);
     const { error } = await sb
       .from("profiles")
@@ -1659,6 +1700,7 @@ function Profile({
           avatar_icon: avatar,
         },
       });
+    if (!error) onProfileSaved(name.trim(), avatar, birthDate);
     setSaving(false);
     notify(error ? authErrorMessage(error.message) : "Perfil atualizado");
   }
@@ -1729,10 +1771,12 @@ function Profile({
             onChange={(e) => setBirthDate(e.target.value)}
           />
         </label>
-        <label>
-          E-mail
-          <input value={user?.email ?? "voce@exemplo.com"} readOnly />
-        </label>
+        {!user?.is_anonymous && (
+          <label>
+            E-mail
+            <input value={user?.email ?? ""} readOnly />
+          </label>
+        )}
         <label className="confirm">
           <input type="checkbox" /> Confirmo que sou maior de 18 anos para
           acessar edições adultas.
@@ -1740,9 +1784,15 @@ function Profile({
         <button disabled={saving} className="button-primary">
           {saving ? "SALVANDO…" : "SALVAR ALTERAÇÕES"}
         </button>
-        <button type="button" className="text-action" onClick={signOut}>
-          Sair da conta
-        </button>
+        {user?.is_anonymous ? (
+          <button type="button" className="text-action" onClick={() => setView("auth")}>
+            Acesso de administrador
+          </button>
+        ) : (
+          <button type="button" className="text-action" onClick={signOut}>
+            Sair da administração
+          </button>
+        )}
       </form>
     </section>
   );
@@ -1813,6 +1863,10 @@ function authErrorMessage(message: string) {
   return message;
 }
 function gameError(message: string) {
+  if (message.includes("room_already_started")) return "A partida já começou. Aguarde a sala voltar à espera para entrar.";
+  if (message.includes("waiting_for_players")) return "Convide pelo menos um amigo para começar.";
+  if (message.includes("members_changed")) return "A lista de participantes mudou. Confira quem está na sala e tente novamente.";
+
   if (message.includes("room_not_found"))
     return "Sala não encontrada ou já encerrada.";
   if (message.includes("age_restricted"))
@@ -1900,6 +1954,10 @@ function Admin({ notify }: { notify: (s: string) => void }) {
     e.preventDefault();
     if (!sb) return;
     if (!coverFile) return notify("Selecione uma capa para a edição.");
+    if (!["image/png", "image/jpeg"].includes(coverFile.type))
+      return notify("A capa precisa ser um arquivo PNG, JPG ou JPEG.");
+    if (coverFile.size > 10 * 1024 * 1024)
+      return notify("A capa deve ter no máximo 10 MB.");
     const path = `${crypto.randomUUID()}-${coverFile.name.replace(/[^a-zA-Z0-9._-]/g, "")}`;
     const upload = await sb.storage
       .from("edition-covers")
@@ -2004,13 +2062,14 @@ function Admin({ notify }: { notify: (s: string) => void }) {
     if (editionLocked)
       return notify("Mova a edição para rascunho antes de alterar a capa.");
     if (!sb || !selected || !replacementCover)
-      return notify("Selecione um arquivo PNG.");
-    if (replacementCover.type !== "image/png")
-      return notify("A capa precisa ser um arquivo PNG.");
+      return notify("Selecione um arquivo PNG, JPG ou JPEG.");
+    if (!["image/png", "image/jpeg"].includes(replacementCover.type))
+      return notify("A capa precisa ser um arquivo PNG, JPG ou JPEG.");
     if (replacementCover.size > 10 * 1024 * 1024)
       return notify("A capa deve ter no máximo 10 MB.");
     setCoverUploading(true);
-    const path = `${selected.id}-${crypto.randomUUID()}.png`;
+    const extension = replacementCover.type === "image/png" ? "png" : "jpg";
+    const path = `${selected.id}-${crypto.randomUUID()}.${extension}`;
     const upload = await sb.storage
       .from("edition-covers")
       .upload(path, replacementCover);
@@ -2070,7 +2129,7 @@ function Admin({ notify }: { notify: (s: string) => void }) {
             <input
               required
               type="file"
-              accept="image/png"
+              accept="image/png,image/jpeg"
               onChange={(e) => setCoverFile(e.target.files?.[0] ?? null)}
             />
           </label>
@@ -2248,18 +2307,20 @@ function Admin({ notify }: { notify: (s: string) => void }) {
               className="cover-picker"
               htmlFor={editionLocked ? undefined : "replacement-cover"}
             >
-              <span className="cover-picker-title">CAPA DA EDIÇÃO · PNG</span>
+              <span className="cover-picker-title">
+                CAPA DA EDIÇÃO · PNG, JPG OU JPEG
+              </span>
               <input
                 id="replacement-cover"
                 type="file"
-                accept="image/png"
+                accept="image/png,image/jpeg"
                 required
                 disabled={editionLocked}
                 onChange={(e) =>
                   setReplacementCover(e.target.files?.[0] ?? null)
                 }
               />
-              <span className="cover-picker-button">＋ SELECIONAR PNG</span>
+              <span className="cover-picker-button">＋ SELECIONAR IMAGEM</span>
               <span className="cover-picker-name">
                 {replacementCover?.name ?? "Nenhum arquivo selecionado"}
               </span>

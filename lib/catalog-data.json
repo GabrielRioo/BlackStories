@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "title": "Casos Improváveis",
+    "description": "Mistérios cotidianos com explicações inesperadas.",
+    "category": "Mistério",
+    "age_rating": 14,
+    "cover_url": "/covers/casos-improvaveis.png",
+    "card_front_color": "#e9e1d3",
+    "card_back_color": "#a9362d",
+    "cards": [
+      {
+        "id": "21111111-1111-4111-8111-111111111111",
+        "card_number": 1,
+        "title": "A luz da varanda",
+        "prompt": "Todas as noites, Lia apagava todas as luzes antes de dormir, menos a da varanda. Naquela noite, apagou também a varanda e salvou uma vida. O que aconteceu?",
+        "solution": "A luz atraía mariposas que serviam de alimento para um morcego preso na tela. Ao apagar a luz, Lia percebeu o animal debatendo-se no escuro e conseguiu libertá-lo.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "21111111-1111-4111-8111-111111111112",
+        "card_number": 2,
+        "title": "O café intacto",
+        "prompt": "Caio pediu um café, esperou dez minutos sem tocá-lo, agradeceu ao garçom e foi embora satisfeito. Por quê?",
+        "solution": "Caio era técnico de manutenção. Ele aguardava para confirmar se a mesa recém-consertada permanecia estável com uma xícara cheia sobre ela.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "21111111-1111-4111-8111-111111111113",
+        "card_number": 3,
+        "title": "Três passos",
+        "prompt": "Ao entrar em casa, Joana deu exatamente três passos, parou e chamou a polícia. Nada parecia fora do lugar. O que ela percebeu?",
+        "solution": "Joana era cega e sempre deixava um tapete-guia até a parede. No terceiro passo, o tapete terminava antes do habitual: alguém o havia deslocado ao entrar.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "21111111-1111-4111-8111-111111111114",
+        "card_number": 4,
+        "title": "A fotografia vazia",
+        "prompt": "Uma fotógrafa passou a tarde esperando uma praça ficar vazia. Quando finalmente todos foram embora, ela desistiu da foto. Por quê?",
+        "solution": "Ela fotografaria a sombra coletiva durante um eclipse parcial. Quando a praça esvaziou, o fenômeno já havia terminado.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "21111111-1111-4111-8111-111111111115",
+        "card_number": 5,
+        "title": "O bilhete molhado",
+        "prompt": "Um bilhete completamente molhado provou que Renato dizia a verdade, embora nenhuma palavra pudesse ser lida. Como?",
+        "solution": "O bilhete era uma senha de papel hidrossensível entregue seco na entrada de uma piscina. Estar molhado comprovava que Renato havia passado pela área aquática.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:6",
+        "card_number": 6,
+        "title": "A onda doce",
+        "prompt": "Uma rua foi atingida por uma onda que derrubou construções. Quem tentou fugir ficou cada vez mais lento, embora não houvesse lama. O que invadiu a rua?",
+        "solution": "Era melaço. Em 1919, o rompimento de um tanque provocou a Grande Inundação de Melaço de Boston. O líquido denso formou uma onda e dificultou os movimentos das pessoas.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:7",
+        "card_number": 7,
+        "title": "A nuvem invisível",
+        "prompt": "Ao amanhecer, animais e moradores próximos a um lago foram encontrados sem vida. Não havia fogo, marcas de violência ou cheiro estranho. O lago parecia tranquilo. O que aconteceu?",
+        "solution": "O enigma se inspira no desastre do Lago Nyos, em Camarões. Uma liberação súbita de dióxido de carbono formou uma nuvem rente ao solo que deslocou o oxigênio.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:8",
+        "card_number": 8,
+        "title": "Meio-dia sem luz",
+        "prompt": "Era meio-dia, mas motoristas abandonaram os veículos porque não conseguiam enxergar a rua. Não houve eclipse nem falta de energia. Por quê?",
+        "solution": "Uma mistura extrema de neblina e poluição reduziu a visibilidade quase a zero. O caso se inspira no Grande Nevoeiro de Londres de 1952.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:9",
+        "card_number": 9,
+        "title": "O navio perfeito",
+        "prompt": "Um navio de guerra novo, caro e praticamente intacto afundou poucos minutos depois de iniciar sua primeira viagem. Ele não atingiu nada e não foi atacado. Por quê?",
+        "solution": "O projeto o deixou alto e instável, com peso excessivo acima da linha d'água. Uma rajada o inclinou, a água entrou pelas aberturas dos canhões e ele afundou. O caso se inspira no navio sueco Vasa.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:10",
+        "card_number": 10,
+        "title": "A ponte que dançava",
+        "prompt": "Uma ponte vazia começou a ondular até se destruir. Não houve terremoto, explosão ou colisão. O que a derrubou?",
+        "solution": "O vento provocou oscilações aerodinâmicas crescentes na estrutura. O caso se inspira no colapso da ponte Tacoma Narrows, filmado em 1940.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:11",
+        "card_number": 11,
+        "title": "A medida perdida",
+        "prompt": "Uma nave funcionou como planejado durante meses, mas desapareceu ao chegar ao destino. Duas equipes haviam feito cálculos corretos. Como ambas estavam certas e a missão falhou?",
+        "solution": "As equipes usaram sistemas de unidades diferentes: uma trabalhava com unidades imperiais e outra com o sistema métrico. O erro se inspira na perda da Mars Climate Orbiter.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:12",
+        "card_number": 12,
+        "title": "O voo sem combustível",
+        "prompt": "Um grande avião ficou sem combustível em pleno voo, embora a quantidade calculada antes da decolagem parecesse suficiente. Não havia vazamento. Por quê?",
+        "solution": "Houve confusão entre libras e quilogramas no abastecimento. O avião planou até uma antiga pista. O episódio ficou conhecido como o Planador de Gimli.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:13",
+        "card_number": 13,
+        "title": "Quatro silêncios",
+        "prompt": "Durante a noite, os quatro motores de um avião pararam quase ao mesmo tempo. Os tanques estavam cheios e nenhum motor estava quebrado. Minutos depois, voltaram a funcionar. O que houve?",
+        "solution": "O avião atravessou uma nuvem de cinzas vulcânicas invisível no radar meteorológico. A cinza fundiu dentro dos motores e interrompeu a combustão; ao sair da nuvem e perder altitude, parte dela se desprendeu. O caso se inspira no voo British Airways 9.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:14",
+        "card_number": 14,
+        "title": "O piloto do lado de fora",
+        "prompt": "Durante um voo, passageiros viram o piloto principal do lado de fora do avião. Mesmo assim, ele pousou vivo. Como isso foi possível?",
+        "solution": "Uma janela da cabine se soltou por ter sido instalada com parafusos inadequados. A descompressão puxou o piloto parcialmente para fora, mas a tripulação o segurou até o pouso. O caso se inspira no voo British Airways 5390.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:15",
+        "card_number": 15,
+        "title": "A cápsula vazia",
+        "prompt": "Um astronauta chegou bem à Terra, mas sua cápsula afundou logo depois. Ele quase morreu já tendo concluído o voo. O que causou isso?",
+        "solution": "A escotilha explosiva abriu antes da hora após o pouso no mar, permitindo a entrada de água. O caso se inspira na missão Mercury-Redstone 4, de Gus Grissom.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:16",
+        "card_number": 16,
+        "title": "A câmera no retorno",
+        "prompt": "Três astronautas sobreviveram ao espaço, ao calor da reentrada e à queda no oceano. Um deles perdeu a consciência somente depois do impacto. O que o atingiu?",
+        "solution": "Uma câmera mal presa se soltou com o impacto da cápsula na água e acertou o astronauta. O episódio ocorreu no retorno da Apollo 12.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:17",
+        "card_number": 17,
+        "title": "O resgate no lugar errado",
+        "prompt": "Centenas de pessoas procuravam um astronauta onde ele deveria ter pousado. Ele estava vivo, mas a centenas de quilômetros dali. Um atraso de segundos explicava tudo. O que ocorreu?",
+        "solution": "Problemas de orientação e o acionamento tardio dos retrofoguetes alteraram a reentrada. A cápsula Aurora 7 caiu cerca de 400 quilômetros fora da área planejada.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:18",
+        "card_number": 18,
+        "title": "A peça quadrada",
+        "prompt": "Três homens só conseguiram respirar porque uma equipe em terra colocou uma peça quadrada em uma abertura redonda. Onde eles estavam?",
+        "solution": "Na Apollo 13, foi necessário improvisar um adaptador para que filtros quadrados de dióxido de carbono funcionassem em encaixes redondos do módulo lunar.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:19",
+        "card_number": 19,
+        "title": "A entrega que bateu na casa",
+        "prompt": "Uma entrega não tripulada atingiu a própria casa de quem a aguardava. Ninguém estava no chão, e a casa não ficava na Terra. O que aconteceu?",
+        "solution": "Uma nave de carga Progress colidiu com a estação espacial Mir durante um teste de acoplamento manual em 1997, danificando um módulo e painéis solares.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:20",
+        "card_number": 20,
+        "title": "A fotografia fatal",
+        "prompt": "Vários aviões voavam juntos sem combater. Um deles encostou em outro e ambos caíram. Por que estavam tão próximos?",
+        "solution": "Eles realizavam um voo em formação para fotografias promocionais. O caso se inspira na colisão do XB-70 Valkyrie com um F-104 em 1966.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:21",
+        "card_number": 21,
+        "title": "A batida no casco",
+        "prompt": "Homens presos no fundo do mar foram encontrados porque conseguiram alcançar uma parte do casco e bater nela. O submarino não havia voltado à superfície. Como chegaram ao casco externo?",
+        "solution": "O submarino S-5 afundou inclinado, deixando a popa próxima da superfície. A tripulação abriu caminho pelo casco exposto e chamou a atenção de um navio, permitindo o resgate.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:22",
+        "card_number": 22,
+        "title": "Três dias no fundo",
+        "prompt": "Um homem foi encontrado vivo dentro de um navio que estava havia quase três dias no fundo do oceano. Ele não usava cilindro de oxigênio. Como sobreviveu?",
+        "solution": "Ele ficou numa bolsa de ar dentro do casco virado, com parte do corpo na água. O caso se inspira no cozinheiro Harrison Okene, resgatado de um rebocador naufragado em 2013.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:23",
+        "card_number": 23,
+        "title": "A viagem sem navio",
+        "prompt": "Uma tripulação perdeu o navio no gelo e ainda assim todos voltaram vivos depois de meses. O comandante considerou a missão fracassada e o resgate um sucesso. Como?",
+        "solution": "O Endurance, de Ernest Shackleton, foi esmagado pelo gelo antártico. A tripulação acampou no gelo, usou botes e organizou uma longa busca por socorro sem perder nenhum integrante.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:24",
+        "card_number": 24,
+        "title": "O bilhete da mina",
+        "prompt": "Um papel preso a uma broca fez famílias comemorarem, embora trouxesse apenas uma frase curta e nenhum pedido de resgate. Por quê?",
+        "solution": "O bilhete confirmou que os 33 mineiros soterrados no Chile em 2010 estavam vivos num abrigo. A perfuração havia finalmente alcançado o grupo.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:25",
+        "card_number": 25,
+        "title": "O mar que fugiu",
+        "prompt": "Turistas correram em direção ao mar quando a água recuou rapidamente. Uma criança tentou fazê-los correr para o lado oposto. Por quê?",
+        "solution": "O recuo incomum podia anteceder a chegada de um tsunami. Reconhecer esse sinal natural salvou vidas em diferentes locais durante o tsunami do Oceano Índico de 2004.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:26",
+        "card_number": 26,
+        "title": "O fogo sob a rua",
+        "prompt": "Uma cidade foi quase abandonada por causa de um incêndio que continuou ativo por décadas, embora poucas chamas fossem visíveis. Onde estava o fogo?",
+        "solution": "O fogo queimava em veios subterrâneos de carvão. O enigma se inspira em Centralia, na Pensilvânia, onde o incêndio sob a cidade começou em 1962.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:27",
+        "card_number": 27,
+        "title": "Carne do céu",
+        "prompt": "Pedaços de carne caíram sobre uma fazenda num dia de céu limpo. Não havia avião, explosão ou tempestade. De onde vieram?",
+        "solution": "A explicação mais aceita para a Chuva de Carne de Kentucky, em 1876, é que urubus regurgitaram alimento enquanto voavam, comportamento defensivo observado nessas aves.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:28",
+        "card_number": 28,
+        "title": "A chuva com escamas",
+        "prompt": "Depois de uma tempestade, ruas distantes do litoral ficaram cobertas de pequenos peixes. Nenhum caminhão perdeu carga. Como eles chegaram ali?",
+        "solution": "Trombas d'água e correntes ascendentes podem erguer animais pequenos de águas rasas e transportá-los antes de deixá-los cair com a chuva.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:29",
+        "card_number": 29,
+        "title": "O lago no buraco",
+        "prompt": "Em poucas horas, um lago mudou de direção, engoliu embarcações e desapareceu numa enorme abertura. Um erro de localização iniciou tudo. O que houve?",
+        "solution": "Uma perfuração atingiu acidentalmente uma mina de sal sob o Lago Peigneur, nos Estados Unidos. A água abriu caminho para as galerias e criou um gigantesco redemoinho.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:30",
+        "card_number": 30,
+        "title": "A mudança no desenho",
+        "prompt": "Duas passarelas lotadas caíram, embora cada peça isolada suportasse o peso previsto. Uma pequena alteração feita para facilitar a montagem duplicou uma carga. Como?",
+        "solution": "No hotel Hyatt Regency, em Kansas City, a mudança no sistema de hastes fez uma conexão sustentar o peso de duas passarelas em vez de uma, contribuindo para o colapso de 1981.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:31",
+        "card_number": 31,
+        "title": "O prédio que queimava carros",
+        "prompt": "Um arranha-céu novo danificou carros estacionados do outro lado da rua sem lançar nada sobre eles. O dia estava ensolarado. Como?",
+        "solution": "A fachada curva e refletiva concentrou luz solar como um espelho côncavo, criando pontos de calor intenso. O caso ocorreu no edifício londrino conhecido como Walkie-Talkie.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:32",
+        "card_number": 32,
+        "title": "Consertos à meia-noite",
+        "prompt": "Durante meses, trabalhadores reforçaram secretamente um arranha-céu durante a noite. O prédio ainda não apresentava rachaduras. Por que tanta urgência?",
+        "solution": "Uma revisão revelou que certas combinações de vento poderiam sobrecarregar as ligações da estrutura. O caso se inspira na correção emergencial do Citicorp Center, em Nova York.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:33",
+        "card_number": 33,
+        "title": "Passos fora de ritmo",
+        "prompt": "Uma ponte recém-inaugurada balançava tanto que foi fechada. Ela estava intacta e o vento era fraco. Pediram que as pessoas mudassem o modo de andar. Por quê?",
+        "solution": "Os pedestres ajustavam inconscientemente os passos ao movimento lateral da ponte, reforçando a oscilação. O fenômeno ocorreu na Millennium Bridge, em Londres.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:34",
+        "card_number": 34,
+        "title": "O farol viajante",
+        "prompt": "Um farol histórico percorreu quase um quilômetro sem navegar e continuou inteiro e funcionando. Por que foi movido?",
+        "solution": "A erosão costeira aproximava o mar perigosamente. O Farol do Cabo Hatteras foi erguido sobre uma estrutura e deslocado lentamente por trilhos em 1999.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:35",
+        "card_number": 35,
+        "title": "A cidade em movimento",
+        "prompt": "Moradores precisaram mudar de casa mesmo sem enchente, guerra ou contaminação. A cidade continuaria existindo, mas em outro lugar. O que avançava sob ela?",
+        "solution": "Uma mina subterrânea se expandia e tornava o terreno instável. O caso se inspira na transferência gradual de partes de Kiruna, cidade mineradora da Suécia.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:36",
+        "card_number": 36,
+        "title": "A torre no lago",
+        "prompt": "Em certos meses, apenas a torre de uma igreja aparece no meio de um lago. Ela não foi construída na água e o nível não subiu por causas naturais. O que aconteceu?",
+        "solution": "Uma vila foi inundada deliberadamente para a criação de um reservatório. A torre da antiga Curon, na Itália, permaneceu acima da água.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:37",
+        "card_number": 37,
+        "title": "A ilha proibida",
+        "prompt": "Cientistas impediram visitantes de pisar numa ilha recém-descoberta, embora ela não fosse propriedade de ninguém e não houvesse animais perigosos. Por quê?",
+        "solution": "A ilha havia acabado de surgir de uma erupção vulcânica. Restringir o acesso a Surtsey permitiu observar como a vida coloniza um território novo sem interferência humana.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:38",
+        "card_number": 38,
+        "title": "O mapa desatualizado",
+        "prompt": "Marinheiros procuraram uma ilha indicada em mapas modernos e encontraram apenas oceano profundo. Não estavam perdidos. Como uma ilha entrou nos mapas?",
+        "solution": "A chamada Sandy Island persistiu por décadas em bases cartográficas devido à repetição de um registro antigo incorreto. Uma expedição confirmou que ela não existia.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:39",
+        "card_number": 39,
+        "title": "Duas cidades, o mesmo homem",
+        "prompt": "Um homem sobreviveu a uma explosão devastadora, viajou para casa e, poucos dias depois, enfrentou outra explosão semelhante. Por que ele estava nas duas cidades?",
+        "solution": "Tsutomu Yamaguchi estava a trabalho em Hiroshima quando ocorreu a primeira bomba atômica e retornou para Nagasaki, sua cidade, antes da segunda. Ele sobreviveu às duas.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:40",
+        "card_number": 40,
+        "title": "Folhas depois do clarão",
+        "prompt": "Árvores muito próximas de uma explosão que destruiu construções voltaram a produzir folhas. Algumas ainda vivem. Como resistiram?",
+        "solution": "Certas árvores, especialmente ginkgos, rebrotaram de tecidos protegidos sob o solo após a bomba de Hiroshima. Elas se tornaram símbolos de sobrevivência.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:41",
+        "card_number": 41,
+        "title": "A maratona de 54 anos",
+        "prompt": "Um corredor levou mais de meio século para terminar uma maratona sem passar todo esse tempo correndo. Seu resultado final foi oficialmente anunciado. Como?",
+        "solution": "Shizo Kanakuri abandonou discretamente a maratona olímpica de 1912. Décadas depois, foi convidado a voltar e cruzar simbolicamente a linha de chegada, registrando um tempo de mais de 54 anos.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:42",
+        "card_number": 42,
+        "title": "Dois países, uma Olimpíada",
+        "prompt": "Numa mesma edição dos Jogos Olímpicos, parte das provas ocorreu meses antes e em outro continente. Não houve mudança de sede por guerra. Por quê?",
+        "solution": "As rígidas regras de quarentena da Austrália impediram a entrada dos cavalos. As provas equestres dos Jogos de Melbourne de 1956 foram realizadas em Estocolmo, na Suécia.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:43",
+        "card_number": 43,
+        "title": "A dose do campeão",
+        "prompt": "Um corredor recebeu pequenas doses de uma substância venenosa durante a prova e ainda assim foi declarado vencedor. Seus treinadores acreditavam estar ajudando. O que deram a ele?",
+        "solution": "Na maratona olímpica de 1904, Thomas Hicks recebeu estricnina em pequenas doses, então usada como estimulante, além de conhaque. Ele terminou exausto e precisou de assistência.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:44",
+        "card_number": 44,
+        "title": "A enchente de cerveja",
+        "prompt": "Pessoas morreram afogadas numa região sem rio, chuva ou rompimento de represa. O líquido veio de dentro da cidade. O que inundou as ruas?",
+        "solution": "Um enorme tonel de cerveja rompeu numa cervejaria londrina em 1814 e desencadeou a ruptura de outros recipientes, produzindo a chamada Enchente de Cerveja de Londres.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:45",
+        "card_number": 45,
+        "title": "O navio no cais",
+        "prompt": "Um navio virou e causou uma tragédia antes mesmo de deixar o cais. O tempo estava bom e não houve colisão. Por quê?",
+        "solution": "O SS Eastland estava instável e muito carregado na parte superior. O deslocamento dos passageiros para um lado fez a embarcação adernar no rio Chicago em 1915.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:46",
+        "card_number": 46,
+        "title": "Pedras de gelo",
+        "prompt": "Centenas de pessoas e animais foram atingidos durante uma tempestade sem enchente, tornado ou deslizamento. O perigo caiu em pedaços sólidos. O que era?",
+        "solution": "Uma tempestade de granizo excepcional atingiu a região de Moradabad, na Índia, em 1888. Registros avaliados pela Organização Meteorológica Mundial a tratam como o evento de granizo mais mortal documentado.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:47",
+        "card_number": 47,
+        "title": "Um único clarão",
+        "prompt": "Mais de vinte pessoas abrigadas dentro da mesma construção morreram por causa de um único clarão do lado de fora. O teto não desabou. O que aconteceu?",
+        "solution": "Um raio atingiu uma cabana onde muitas pessoas se protegiam, permitindo que a corrente se espalhasse pela estrutura e pelo solo. O evento ocorreu no atual Zimbábue em 1975.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:48",
+        "card_number": 48,
+        "title": "O incêndio trazido pela chuva",
+        "prompt": "Uma tempestade causou um incêndio enorme num local cheio de água ao redor. A chuva não conseguiu apagá-lo. O que queimou?",
+        "solution": "Um raio incendiou um tanque de petróleo; o combustível em chamas se espalhou sobre a água de uma área inundada. O desastre ocorreu em Dronka, no Egito, em 1994.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:49",
+        "card_number": 49,
+        "title": "O ataque do Sol",
+        "prompt": "Computadores avisaram que vários mísseis inimigos haviam sido lançados. Um oficial decidiu não responder porque desconfiou do céu limpo. O que os sensores viram?",
+        "solution": "Satélites soviéticos confundiram reflexos do Sol em nuvens com lançamentos de mísseis em 1983. Stanislav Petrov considerou o alerta falso e evitou uma escalada.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111111:50",
+        "card_number": 50,
+        "title": "A bomba que não explodiu",
+        "prompt": "Uma bomba caiu de um avião, abriu seu paraquedas e chegou ao solo quase pronta para explodir. Nenhuma guerra estava acontecendo. Como ela foi lançada?",
+        "solution": "Um bombardeiro sofreu uma falha estrutural sobre Goldsboro, nos Estados Unidos, em 1961, e deixou cair duas bombas nucleares. Dispositivos de segurança impediram a detonação nuclear.",
+        "front_color": "#e9e1d3",
+        "back_color": "#a9362d"
+      }
+    ]
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "title": "Casos Macabros",
+    "description": "Cinquenta enigmas sombrios sobre mortes, velórios, acidentes e segredos inquietantes.",
+    "category": "Macabro",
+    "age_rating": 18,
+    "cover_url": "/covers/casos-macabros.png",
+    "card_front_color": "#171313",
+    "card_back_color": "#671414",
+    "cards": [
+      {
+        "id": "22222222-2222-4222-8222-222222222222:1",
+        "card_number": 1,
+        "title": "O último retrato",
+        "prompt": "Uma família agradeceu ao fotógrafo por fazer o morto parecer vivo. Ele não usou montagem. Como?",
+        "solution": "Retratos pós-morte eram preparados com suportes e poses para criar uma última lembrança do falecido.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:2",
+        "card_number": 2,
+        "title": "A campainha do necrotério",
+        "prompt": "Toda madrugada uma campainha tocava dentro de uma gaveta fechada. Nunca havia alguém vivo ali. O que a acionava?",
+        "solution": "A dilatação de uma bandeja metálica mal encaixada pressionava o interruptor quando a refrigeração desligava.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:3",
+        "card_number": 3,
+        "title": "O jantar silencioso",
+        "prompt": "Seis pessoas sentaram-se à mesa. Somente uma comeu; as outras não podiam reclamar. Por quê?",
+        "solution": "A mulher fazia uma refeição memorial diante de manequins vestidos com roupas de parentes falecidos.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:4",
+        "card_number": 4,
+        "title": "O túmulo aberto",
+        "prompt": "Um coveiro abriu um túmulo e encontrou o caixão vazio. Ninguém roubara o corpo. Onde estava?",
+        "solution": "Uma enchente subterrânea deslocara o caixão por uma galeria de drenagem até outro ponto do cemitério.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:5",
+        "card_number": 5,
+        "title": "A voz no forno",
+        "prompt": "Um padeiro ouvia alguém pedir socorro sempre que acendia o forno. A padaria estava vazia. De onde vinha?",
+        "solution": "O calor empurrava ar por uma tubulação ligada ao porão vizinho, reproduzindo palavras de um rádio.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:6",
+        "card_number": 6,
+        "title": "Flores frescas",
+        "prompt": "Flores novas apareciam diariamente sobre uma sepultura sem que ninguém entrasse no cemitério. Como?",
+        "solution": "Galhos floridos atravessavam o muro e o vento deixava pétalas exatamente sobre a lápide.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:7",
+        "card_number": 7,
+        "title": "A casa embalsamada",
+        "prompt": "Todas as portas de uma casa haviam sido vedadas por dentro. O antigo dono queria conservar algo. O quê?",
+        "solution": "Ele era taxidermista e vedara os cômodos para proteger da umidade uma coleção de animais preparados.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:8",
+        "card_number": 8,
+        "title": "O homem no relógio",
+        "prompt": "Um relojoeiro morreu exatamente quando o relógio da torre parou. Qual foi a relação?",
+        "solution": "Ele trabalhava dentro do mecanismo; uma peça solta travou o relógio e causou o acidente.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:9",
+        "card_number": 9,
+        "title": "Cinzas na biblioteca",
+        "prompt": "Toda semana surgiam cinzas sobre o mesmo livro, embora fogo fosse proibido. Por quê?",
+        "solution": "O livro ficava sob uma ventilação conectada à chaminé de um antigo crematório vizinho.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:10",
+        "card_number": 10,
+        "title": "O convidado enterrado",
+        "prompt": "Um homem foi a um casamento e acabou enterrado antes do fim da festa. Ninguém cometeu crime. Como?",
+        "solution": "Ele interpretava o morto numa cerimônia teatral com um cenário de sepultura.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:11",
+        "card_number": 11,
+        "title": "A janela lacrada",
+        "prompt": "Uma mulher morreu num quarto cuja única janela estava pregada havia décadas. A janela foi a causa. Como?",
+        "solution": "Sem ventilação, um aquecedor defeituoso acumulou monóxido de carbono.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:12",
+        "card_number": 12,
+        "title": "O sino sob a terra",
+        "prompt": "Um sino tocou debaixo da terra e salvou uma vida. Não havia igreja subterrânea. O que houve?",
+        "solution": "Era um sino de segurança ligado a um caixão de espera. Um homem dado como morto despertou e puxou a corda.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:13",
+        "card_number": 13,
+        "title": "A máscara de cera",
+        "prompt": "A polícia identificou uma vítima graças a uma máscara feita depois de sua morte. Como?",
+        "solution": "Moldes faciais de cera ou gesso preservavam os traços para permitir reconhecimento.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:14",
+        "card_number": 14,
+        "title": "A visita das mariposas",
+        "prompt": "Ao abrir certa gaveta, dezenas de mariposas surgiam. Nada vivo era guardado ali. O que procuravam?",
+        "solution": "A gaveta continha roupas antigas de lã onde larvas de traças haviam se desenvolvido.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:15",
+        "card_number": 15,
+        "title": "O retrato que envelhecia",
+        "prompt": "O rosto num retrato parecia envelhecer, embora ninguém alterasse a pintura. Por quê?",
+        "solution": "O verniz escurecia de modo desigual e revelava aos poucos uma pintura anterior.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:16",
+        "card_number": 16,
+        "title": "A marca na parede",
+        "prompt": "Toda noite uma mancha humana aparecia na parede e sumia ao amanhecer. Não era sombra. O que era?",
+        "solution": "A umidade condensava numa área fria onde uma antiga porta havia sido fechada.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:17",
+        "card_number": 17,
+        "title": "O cadáver que apontava",
+        "prompt": "Ao abrir o caixão, a mão do morto parecia apontar para o culpado. Como, sem movimento sobrenatural?",
+        "solution": "O rigor fixara o braço; quando o suspeito se aproximou por aquele lado, a coincidência pareceu uma acusação.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:18",
+        "card_number": 18,
+        "title": "A fotografia no bolso",
+        "prompt": "A foto encontrada com um morto mostrava o lugar onde ele seria encontrado dias depois. Como?",
+        "solution": "Ele era perito, fotografara o terreno numa vistoria e retornara sozinho, quando sofreu um acidente.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:19",
+        "card_number": 19,
+        "title": "A autópsia interrompida",
+        "prompt": "O médico iniciou uma autópsia e chamou uma ambulância. Ele não havia cometido engano. Por quê?",
+        "solution": "Percebeu sinais mínimos de circulação: a pessoa estava em estado de catalepsia e ainda vivia.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:20",
+        "card_number": 20,
+        "title": "O cheiro de amêndoas",
+        "prompt": "Um investigador saiu ao sentir um aroma agradável que ninguém mais percebeu. Isso salvou sua vida. Por quê?",
+        "solution": "Ele reconheceu o odor associado a certos compostos de cianeto e suspeitou de gás tóxico.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:21",
+        "card_number": 21,
+        "title": "A cadeira vazia",
+        "prompt": "Num velório, todos cumprimentavam uma cadeira vazia antes de falar com a família. Por quê?",
+        "solution": "Sobre ela estava uma pequena urna funerária encoberta por um véu escuro.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:22",
+        "card_number": 22,
+        "title": "O colecionador de dentes",
+        "prompt": "Centenas de dentes humanos foram encontrados sob o piso de uma loja. Não havia crime. Como chegaram ali?",
+        "solution": "O imóvel pertencera a um dentista que descartava dentes extraídos por uma abertura no assoalho.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:23",
+        "card_number": 23,
+        "title": "O vestido no poço",
+        "prompt": "Um vestido de noiva apareceu num poço seco. Sua dona estava viva e o jogara ali de propósito. Por quê?",
+        "solution": "O tecido fora contaminado por um produto da antiga lavanderia; ela isolou a peça antes de pedir ajuda.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:24",
+        "card_number": 24,
+        "title": "A vela que denunciou",
+        "prompt": "Uma vela apagada revelou que alguém morrera antes do horário registrado. Como?",
+        "solution": "O comprimento restante e a taxa de queima mostraram por quanto tempo ela ficara acesa no quarto.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:25",
+        "card_number": 25,
+        "title": "O caixão pesado",
+        "prompt": "Um caixão vazio exigiu seis pessoas para ser carregado. Não era feito de material especial. O que havia dentro?",
+        "solution": "Ele transportava ferramentas e terra retiradas de uma escavação arqueológica autorizada.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:26",
+        "card_number": 26,
+        "title": "O espelho coberto",
+        "prompt": "Depois de uma morte, todos os espelhos foram cobertos. Um permaneceu descoberto e revelou um segredo. Qual?",
+        "solution": "O espelho sem poeira fora retirado recentemente; atrás dele estavam documentos escondidos.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:27",
+        "card_number": 27,
+        "title": "A segunda certidão",
+        "prompt": "Uma mulher recebeu duas certidões de óbito do mesmo homem em datas diferentes. Ambas eram verdadeiras. Como?",
+        "solution": "Pai e filho tinham o mesmo nome completo e os documentos omitiram o sufixo.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:28",
+        "card_number": 28,
+        "title": "O corpo na exposição",
+        "prompt": "Milhares observaram um corpo durante anos, mas a polícia só foi chamada quando um braço caiu. Por quê?",
+        "solution": "Todos pensavam ser um manequim; o dano revelou restos humanos preservados.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:29",
+        "card_number": 29,
+        "title": "O quarto sem poeira",
+        "prompt": "A polícia soube que alguém visitava uma casa abandonada porque um cômodo estava mais sujo. Como?",
+        "solution": "Pegadas recentes espalharam fuligem de uma lareira pelo piso.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:30",
+        "card_number": 30,
+        "title": "O jardim de ossos",
+        "prompt": "Dezenas de pequenos ossos apareceram alinhados sob uma roseira. Não eram humanos nem de animais. O que eram?",
+        "solution": "Eram peças de espartilho e utensílios antigos fabricados em osso.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:31",
+        "card_number": 31,
+        "title": "A mala na estação",
+        "prompt": "Uma mala ficou décadas numa estação e ninguém ousava abri-la. Não havia corpo nem explosivo. Por que o medo?",
+        "solution": "A etiqueta dizia conter amostras anatômicas, mas guardava moldes de gesso de uma escola médica.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:32",
+        "card_number": 32,
+        "title": "O morto no teatro",
+        "prompt": "O público aplaudiu um homem morto durante minutos sem saber. Como?",
+        "solution": "Ele interpretava um personagem imóvel na cena final e sofreu um mal súbito antes de a cortina fechar.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:33",
+        "card_number": 33,
+        "title": "A aliança na árvore",
+        "prompt": "Décadas depois de um desaparecimento, uma aliança foi achada dentro de uma árvore. Como entrou?",
+        "solution": "Fora pendurada num galho jovem e o crescimento do tronco envolveu o objeto.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:34",
+        "card_number": 34,
+        "title": "A carta do falecido",
+        "prompt": "Uma carta escrita à mão chegou anos depois da morte do remetente. Não era fraude nem atraso postal. Como?",
+        "solution": "Ele deixara cartas programadas com um tabelião para aniversários futuros.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:35",
+        "card_number": 35,
+        "title": "O poço respirava",
+        "prompt": "Moradores ouviam o poço inspirar e expirar. Não havia animal lá dentro. O que causava o som?",
+        "solution": "Mudanças de pressão faziam o ar circular por túneis subterrâneos conectados ao poço.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:36",
+        "card_number": 36,
+        "title": "O sangue no mármore",
+        "prompt": "Manchas vermelhas reapareciam num mármore mesmo depois de limpas. Exames mostraram que não era sangue. O que era?",
+        "solution": "Minerais de ferro na pedra oxidavam com a umidade e migravam para a superfície.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:37",
+        "card_number": 37,
+        "title": "O homem sem sombra",
+        "prompt": "Uma testemunha jurou que o suspeito não projetava sombra. Isso provou onde ele estava. Como?",
+        "solution": "A filmagem tinha luz difusa de estúdio, não o sol da rua que ele alegava.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:38",
+        "card_number": 38,
+        "title": "O ouvido na parede",
+        "prompt": "Um homem confessou porque ouvia um coração dentro da parede. Não havia corpo escondido. O que escutava?",
+        "solution": "Uma tubulação vibrava no ritmo de seu pulso; a culpa transformou o som mecânico numa batida.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:39",
+        "card_number": 39,
+        "title": "A fotografia fechada",
+        "prompt": "Uma câmera lacrada registrou uma figura num quarto vazio depois da morte do dono. Ninguém entrou. Como?",
+        "solution": "O disparador automático fotografou um casaco movido pela ventilação durante longa exposição.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:40",
+        "card_number": 40,
+        "title": "O enterro invertido",
+        "prompt": "Um homem pediu para ser enterrado de bruços porque isso o protegeria. De quê?",
+        "solution": "Ele temia ser enterrado vivo e acreditava que a posição ajudaria a escapar de seu caixão de segurança.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:41",
+        "card_number": 41,
+        "title": "A lápide quente",
+        "prompt": "No inverno, apenas uma lápide permanecia quente e sem neve. Não havia velas. Por quê?",
+        "solution": "Uma tubulação antiga de vapor passava sob aquele ponto.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:42",
+        "card_number": 42,
+        "title": "O telefone enterrado",
+        "prompt": "Um telefone tocou debaixo da terra durante um funeral. Não pertencia aos presentes. Como?",
+        "solution": "O aparelho ficara no bolso do falecido e uma chamada programada tocou antes do sepultamento.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:43",
+        "card_number": 43,
+        "title": "A mão de gesso",
+        "prompt": "Uma mão achada numa parede levou a polícia a procurar uma pessoa desaparecida. A mão não era humana. Por quê?",
+        "solution": "Era um molde com uma cicatriz característica que permitiu identificar a pessoa.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:44",
+        "card_number": 44,
+        "title": "A sombra no lençol",
+        "prompt": "O contorno de um rosto surgiu num lençol guardado por anos. Não havia tinta. Como?",
+        "solution": "Óleos e cosméticos transferidos ao tecido oxidaram e ficaram visíveis.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:45",
+        "card_number": 45,
+        "title": "O cadáver mais leve",
+        "prompt": "Um corpo ficou mais leve entre duas pesagens sem que nada fosse retirado. As balanças estavam certas. Por quê?",
+        "solution": "As pesagens ocorreram antes e depois do descongelamento; gelo e líquidos deixaram o envoltório.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:46",
+        "card_number": 46,
+        "title": "A porta por dentro",
+        "prompt": "Uma cripta foi encontrada trancada pelo lado de dentro, mas ninguém vivo esteve ali. Como?",
+        "solution": "A porta possuía contrapeso e trava automática e se fechou sozinha no último sepultamento.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:47",
+        "card_number": 47,
+        "title": "Os passos do teto",
+        "prompt": "Passos eram ouvidos sobre o necrotério, embora não houvesse andar superior. O que caminhava?",
+        "solution": "Pombos andavam sobre a cobertura metálica, que amplificava cada passo.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:48",
+        "card_number": 48,
+        "title": "A mensagem na pele",
+        "prompt": "Uma palavra apareceu na pele de um morto horas depois de ele ser encontrado. Ninguém escreveu. Como?",
+        "solution": "A pressão contra letras em relevo sob o corpo impediu a circulação local e formou a marca.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:49",
+        "card_number": 49,
+        "title": "O retrato sem olhos",
+        "prompt": "Todos os olhos de uma fotografia antiga desapareceram, mas o resto permaneceu. Quem os removeu?",
+        "solution": "A tinta usada para retocar as pupilas tinha outra composição e desbotou antes.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222:50",
+        "card_number": 50,
+        "title": "O último passageiro",
+        "prompt": "Um motorista terminou a viagem com um passageiro a mais do que registrara. Ninguém entrou no caminho. Como?",
+        "solution": "Ele transportava uma gestante que deu à luz antes de chegar ao hospital.",
+        "front_color": "#171313",
+        "back_color": "#671414"
+      }
+    ]
+  },
+  {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "title": "Histórias Assustadoras",
+    "description": "Cinquenta mistérios de fantasmas, casas estranhas e fenômenos inexplicáveis com soluções surpreendentes.",
+    "category": "Sobrenatural",
+    "age_rating": 14,
+    "cover_url": "/covers/historias-assustadoras.png",
+    "card_front_color": "#e8e3d1",
+    "card_back_color": "#243746",
+    "cards": [
+      {
+        "id": "33333333-3333-4333-8333-333333333333:1",
+        "card_number": 1,
+        "title": "A luz do sótão",
+        "prompt": "Toda noite a luz do sótão acendia depois que a família desligava a energia. Ninguém subia. O que acontecia?",
+        "solution": "Uma luminária solar junto à janela acendia automaticamente quando escurecia.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:2",
+        "card_number": 2,
+        "title": "O fantasma atrasado",
+        "prompt": "Uma figura cruzava o corredor sempre cinco minutos depois da meia-noite. Quando o relógio foi consertado, sumiu. Por quê?",
+        "solution": "Era a sombra de um trem noturno; o relógio atrasado fazia todos ligarem o fenômeno à meia-noite.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:3",
+        "card_number": 3,
+        "title": "A voz do armário",
+        "prompt": "Uma criança ouvia seu nome vindo do armário apenas em dias de vento. Não havia ninguém dentro. Quem chamava?",
+        "solution": "O vento acionava um brinquedo eletrônico danificado que reproduzia parte do nome.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:4",
+        "card_number": 4,
+        "title": "Pegadas no teto",
+        "prompt": "Pegadas molhadas apareceram no teto depois de uma tempestade. Ninguém morava em cima. Como?",
+        "solution": "Água infiltrou por marcas em forma de pés deixadas por antigos reparos.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:5",
+        "card_number": 5,
+        "title": "A boneca que piscava",
+        "prompt": "Uma boneca piscava somente quando ninguém olhava para ela. Não tinha pilhas. Por quê?",
+        "solution": "As pálpebras funcionavam por gravidade; vibrações mudavam sua inclinação quando as pessoas se afastavam.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:6",
+        "card_number": 6,
+        "title": "O piano sozinho",
+        "prompt": "Um piano tocava três notas toda madrugada, embora fechado e desafinado. O que o tocava?",
+        "solution": "Mudanças de temperatura tensionavam três cordas e peças internas.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:7",
+        "card_number": 7,
+        "title": "A janela que respirava",
+        "prompt": "Uma janela embaçava e limpava em ritmo regular, como se alguém respirasse fora. A casa estava vazia. Por quê?",
+        "solution": "O ciclo de um aquecedor lançava ar quente contra o vidro frio.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:8",
+        "card_number": 8,
+        "title": "O retrato sorridente",
+        "prompt": "A mulher num quadro parecia sorrir apenas quando as velas eram apagadas. A pintura não se movia. Como?",
+        "solution": "Pigmentos e sombras mudavam a percepção da expressão sob luz fraca.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:9",
+        "card_number": 9,
+        "title": "O sino da floresta",
+        "prompt": "Caminhantes ouviam um sino na floresta, mas quanto mais se aproximavam, mais distante parecia. O que era?",
+        "solution": "O som de uma boia no lago era refletido pelas encostas e confundia a direção.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:10",
+        "card_number": 10,
+        "title": "A casa que chorava",
+        "prompt": "Gotas escorriam das paredes sempre que a lareira era acesa. Não havia canos rompidos. Por quê?",
+        "solution": "O calor aumentava a umidade, que condensava nas paredes frias de pedra.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:11",
+        "card_number": 11,
+        "title": "O balanço vazio",
+        "prompt": "Um único balanço se movia sem vento enquanto os outros ficavam parados. O que o empurrava?",
+        "solution": "Uma corrente torcida liberava lentamente a tensão acumulada.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:12",
+        "card_number": 12,
+        "title": "A risada do porão",
+        "prompt": "Uma risada infantil vinha do porão sempre que a lavadora terminava. Não havia criança. Por quê?",
+        "solution": "O aviso sonoro defeituoso ecoava por um duto e parecia uma risada.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:13",
+        "card_number": 13,
+        "title": "A sombra sem dono",
+        "prompt": "Uma sombra atravessava a cozinha todas as tardes, mesmo com a casa vazia. O que a projetava?",
+        "solution": "Um ônibus passava diante de uma placa vazada e projetava uma forma humana pela janela.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:14",
+        "card_number": 14,
+        "title": "O livro que voltava",
+        "prompt": "Um livro retirado da estante reaparecia no lugar durante a noite. Ninguém o guardava. Como?",
+        "solution": "A estante inclinada tinha uma canaleta; o livro deslizava para uma prateleira semelhante.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:15",
+        "card_number": 15,
+        "title": "O assobio da chaminé",
+        "prompt": "A chaminé assobiava uma melodia conhecida quando a casa estava fechada. Quem tocava?",
+        "solution": "Uma grade solta e diferentes frestas produziam notas com o vento.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:16",
+        "card_number": 16,
+        "title": "A menina na fotografia",
+        "prompt": "Uma menina desconhecida apareceu em fotos da casa feitas em décadas diferentes. Ela nunca envelhecia. Quem era?",
+        "solution": "Era uma pintura refletida por um espelho ao fundo.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:17",
+        "card_number": 17,
+        "title": "O quarto mais frio",
+        "prompt": "Um quarto permanecia gelado no verão e sem ar-condicionado. A família dizia que era assombrado. Qual a causa?",
+        "solution": "Uma chaminé desativada puxava ar frio de um porão subterrâneo.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:18",
+        "card_number": 18,
+        "title": "O chamado no poço",
+        "prompt": "Ao gritar num poço, um menino ouvia a resposta antes do eco. Como?",
+        "solution": "Um amigo escondido num túnel lateral respondia antes de o eco real chegar.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:19",
+        "card_number": 19,
+        "title": "A campainha sem visitante",
+        "prompt": "A campainha tocava sempre que começava a chover. A câmera não mostrava ninguém. Por quê?",
+        "solution": "Água entrava num botão antigo e fechava o circuito.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:20",
+        "card_number": 20,
+        "title": "O homem da neblina",
+        "prompt": "Um homem imóvel aparecia diante da escola nas manhãs de neblina e sumia com o sol. Quem era?",
+        "solution": "Era um poste coberto por trepadeiras; a neblina escondia os detalhes.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:21",
+        "card_number": 21,
+        "title": "Os olhos no jardim",
+        "prompt": "Dezenas de olhos brilhavam no jardim à noite e sumiam quando a lanterna se aproximava. O que eram?",
+        "solution": "Gotas de orvalho numa teia refletiam a luz; ao mudar o ângulo, o brilho desaparecia.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:22",
+        "card_number": 22,
+        "title": "A porta que sabia",
+        "prompt": "Uma porta se abria segundos antes de a dona chegar, sem sensor eletrônico. Como?",
+        "solution": "O cachorro reconhecia o carro distante e empurrava a porta mal encaixada.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:23",
+        "card_number": 23,
+        "title": "O visitante do espelho",
+        "prompt": "Um rosto aparecia no espelho depois de banhos quentes. Ninguém o redesenhava. Por quê?",
+        "solution": "Resíduos de sabão de um desenho antigo impediam a condensação em certas áreas.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:24",
+        "card_number": 24,
+        "title": "A escada interminável",
+        "prompt": "No escuro, um hóspede subiu mais degraus do que a casa possuía e terminou no mesmo andar. Como?",
+        "solution": "Ele entrou numa pequena escada de exercício e a confundiu com a escada principal.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:25",
+        "card_number": 25,
+        "title": "O choro da parede",
+        "prompt": "Um choro baixo vinha de dentro da parede somente ao entardecer. O que estava preso ali?",
+        "solution": "Filhotes de gato haviam entrado por uma abertura e se abrigado entre as paredes.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:26",
+        "card_number": 26,
+        "title": "A mensagem apagada",
+        "prompt": "Palavras surgiram numa lousa recém-limpa sem que ninguém escrevesse. Como?",
+        "solution": "A escrita anterior comprimira a superfície; a umidade tornou as marcas visíveis.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:27",
+        "card_number": 27,
+        "title": "A cama que tremia",
+        "prompt": "Uma cama tremia todas as noites no mesmo horário. A casa não ficava perto de ferrovia. Por quê?",
+        "solution": "Uma bomba d'água automática transmitia vibração pela tubulação presa à parede.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:28",
+        "card_number": 28,
+        "title": "O relógio de treze horas",
+        "prompt": "Um relógio bateu treze vezes e todos deixaram a casa. Eles não eram supersticiosos. Por quê?",
+        "solution": "O restaurador reconheceu que uma peça pesada estava prestes a se soltar.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:29",
+        "card_number": 29,
+        "title": "A voz da estátua",
+        "prompt": "Uma estátua sussurrava nomes quando alguém passava. Não havia alto-falante. Como?",
+        "solution": "Vozes de uma sala vizinha percorriam um tubo oco que terminava na boca da estátua.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:30",
+        "card_number": 30,
+        "title": "O hóspede invisível",
+        "prompt": "Um hotel servia café diariamente a um hóspede que ninguém via entrando ou saindo. Quem recebia?",
+        "solution": "Um escritor usava uma passagem de serviço e trabalhava à noite.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:31",
+        "card_number": 31,
+        "title": "O elevador proibido",
+        "prompt": "Um elevador parava num andar inexistente quando chovia. As portas não abriam. Por quê?",
+        "solution": "A umidade afetava um sensor e o painel interpretava uma posição entre dois andares.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:32",
+        "card_number": 32,
+        "title": "A mão na cortina",
+        "prompt": "Toda noite uma mão parecia puxar a cortina. Não havia ninguém atrás dela. O que se movia?",
+        "solution": "Uma trepadeira atravessara uma fresta e o vento movia suas folhas contra o tecido.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:33",
+        "card_number": 33,
+        "title": "O cachorro de pedra",
+        "prompt": "Um cachorro de pedra mudava de posição à noite. Era pesado demais para ser carregado. Como?",
+        "solution": "O solo argiloso cedia com a chuva e girava lentamente o pedestal.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:34",
+        "card_number": 34,
+        "title": "As vozes da fita",
+        "prompt": "Uma fita virgem reproduziu frases de pessoas que já não estavam na sala. Como?",
+        "solution": "Uma gravação antiga havia sido mal apagada e reaparecia como som fraco.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:35",
+        "card_number": 35,
+        "title": "O corredor mais longo",
+        "prompt": "Uma visitante levou dez minutos para atravessar um corredor que exigia segundos. Não parou nem se perdeu. Como?",
+        "solution": "No escuro, entrou numa esteira de exposição que se movia lentamente no sentido contrário.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:36",
+        "card_number": 36,
+        "title": "A lua no porão",
+        "prompt": "Uma lua cheia aparecia na parede de um porão sem janelas. De onde vinha a luz?",
+        "solution": "A luz externa entrava por um duto e era refletida por dois espelhos.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:37",
+        "card_number": 37,
+        "title": "O vulto da estação",
+        "prompt": "Passageiros viam um vulto cruzar os trilhos antes do último trem. Os maquinistas nunca o viam. Por quê?",
+        "solution": "Era a projeção de uma pessoa num anúncio, refletida no vidro da plataforma.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:38",
+        "card_number": 38,
+        "title": "A árvore que batia",
+        "prompt": "Três batidas vinham de dentro de uma árvore oca todas as noites. Não havia pessoa nem ave. O que era?",
+        "solution": "Um galho quebrado golpeava a parede interna do tronco quando a brisa começava.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:39",
+        "card_number": 39,
+        "title": "O cobertor puxado",
+        "prompt": "Uma criança sentia o cobertor ser puxado, mas dormia sozinha e a janela estava fechada. Por quê?",
+        "solution": "O tecido ficava preso entre cama e parede; ao se virar, ela própria o fazia deslizar.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:40",
+        "card_number": 40,
+        "title": "A casa sem reflexo",
+        "prompt": "Uma casa aparecia no lago e sumia quando alguém chegava à margem. Ela não existia na paisagem. O que era?",
+        "solution": "Uma miragem criada por camadas de ar projetava uma construção distante.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:41",
+        "card_number": 41,
+        "title": "O desenho que seguia",
+        "prompt": "Os olhos de um desenho pareciam acompanhar qualquer pessoa pela sala. Não havia mecanismo. Como?",
+        "solution": "Olhos pintados numa superfície côncava criavam a ilusão pela perspectiva.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:42",
+        "card_number": 42,
+        "title": "A música sob a cama",
+        "prompt": "Uma música antiga tocava sob a cama em noites frias. Nenhum aparelho foi encontrado. De onde vinha?",
+        "solution": "Uma tubulação metálica conduzia o som de um rádio num apartamento distante.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:43",
+        "card_number": 43,
+        "title": "O cheiro de flores",
+        "prompt": "Um quarto cheirava a flores no aniversário de uma antiga moradora. Ninguém usava perfume. Por quê?",
+        "solution": "Uma planta externa florescia naquela época e o aroma entrava pela ventilação.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:44",
+        "card_number": 44,
+        "title": "A porta menor",
+        "prompt": "Toda manhã, uma porta parecia alguns centímetros menor. Ela não encolhia. O que mudava?",
+        "solution": "O piso de madeira absorvia umidade à noite e levantava; durante o dia, secava.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:45",
+        "card_number": 45,
+        "title": "O vulto no aquário",
+        "prompt": "Uma figura humana aparecia num aquário vazio quando a luz era apagada. Como?",
+        "solution": "O vidro curvo refletia e distorcia um cabide com casaco atrás do observador.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:46",
+        "card_number": 46,
+        "title": "O sussurro do livro",
+        "prompt": "Um livro sussurrava quando era aberto, sem componentes eletrônicos. O que produzia o som?",
+        "solution": "Páginas finas raspavam numa perfuração e empurravam ar, criando ruído de voz.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:47",
+        "card_number": 47,
+        "title": "A vela azul",
+        "prompt": "A chama de uma vela ficou azul e a família saiu imediatamente. Por quê?",
+        "solution": "A cor indicava vapores químicos; um morador reconheceu o risco de vazamento.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:48",
+        "card_number": 48,
+        "title": "O rosto na torre",
+        "prompt": "Um rosto surgia na janela da torre apenas durante tempestades. A torre estava vazia. O que aparecia?",
+        "solution": "Relâmpagos iluminavam por trás um vitral cujas manchas formavam um rosto.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:49",
+        "card_number": 49,
+        "title": "A chave que girava",
+        "prompt": "Uma chave girava sozinha na fechadura todas as madrugadas. A porta permanecia fechada. Como?",
+        "solution": "A temperatura deformava levemente a porta e transferia pressão da lingueta para a chave.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333:50",
+        "card_number": 50,
+        "title": "O último quarto",
+        "prompt": "Um hóspede ouviu passos chegarem à porta, mas o corredor terminava antes do quarto. Quem caminhava?",
+        "solution": "Os passos vinham de uma escada externa; a parede conduzia o som até o corredor.",
+        "front_color": "#e8e3d1",
+        "back_color": "#243746"
+      }
+    ]
+  },
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "title": "Black Stories 2",
+    "description": "Cinquenta enigmas macabros da edição Black Stories 2.",
+    "category": "Macabro",
+    "age_rating": 18,
+    "cover_url": "/covers/black-stories-2.png",
+    "card_front_color": "#e8e3d1",
+    "card_back_color": "#171313",
+    "cards": [
+      {
+        "id": "44444444-4444-4444-8444-444444444444:1",
+        "card_number": 1,
+        "title": "Ganância Mortal",
+        "prompt": "Um jovem teve que morrer porque sempre queria mais.",
+        "solution": "Numa danceteria, o jovem experimentou ecstasy e várias outras drogas. Ao longo da noite, enquanto dançava loucamente o tempo inteiro, ele foi consumindo cada vez mais pílulas. Por fim, ele morreu de cansaço.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:2",
+        "card_number": 2,
+        "title": "O Combo",
+        "prompt": "Num restaurante próximo, quase todos os clientes que pediram o combo de quatro pratos certa noite tiveram que vomitar mais tarde.",
+        "solution": "O estabelecimento ficava a bordo de um navio. Logo após o jantar, a maré ficou cada vez mais forte, fazendo com que os passageiros vomitassem um após o outro.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:3",
+        "card_number": 3,
+        "title": "Fim da Sede",
+        "prompt": "Um homem morreu porque queria tomar uma Coca-Cola.",
+        "solution": "O homem queria roubar uma latinha de Coca-Cola. Na tentativa de arrombar a máquina, ele a derrubou sobre si mesmo. O peso foi demais.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:4",
+        "card_number": 4,
+        "title": "Fragmentos",
+        "prompt": "Quando um vidro se quebrou, um jovem morreu.",
+        "solution": "O jovem era astronauta e estava em órbita em torno da Terra. Quando o vidro de seu ônibus espacial foi perfurado por um pedaço de lixo espacial, ele se despedaçou; e o jovem, sem proteção contra o frio congelante e sem oxigênio, morreu.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:5",
+        "card_number": 5,
+        "title": "Reencontro",
+        "prompt": "Quando uma jovem finalmente reencontrou seu saudoso tio, que não via há muito tempo, ela ficou em choque.",
+        "solution": "A jovem era estudante de medicina e, em virtude de seu curso, precisava se acostumar com a anatomia do ser humano. Quando viu seu tio morto deitado à sua frente, ela entrou em choque. Por um reencontro como esse ela não estava esperando.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:6",
+        "card_number": 6,
+        "title": "Baleada",
+        "prompt": "Uma mulher foi baleada enquanto estava dirigindo. O carro estava fechado por dentro, e a Polícia não encontrou nenhum buraco de bala no carro.",
+        "solution": "Quando a mulher foi baleada, ela estava num conversível com a capota aberta. A polícia nem precisou buscar por um buraco de bala.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:7",
+        "card_number": 7,
+        "title": "O Tiroteio",
+        "prompt": "Um homem morreu num grande tiroteio, mas não foi atingido por nenhuma bala.",
+        "solution": "Uma gangue de bandidos queria assaltar um banco no velho oeste. O problema é que o xerife da cidade era um pistoleiro temido e não poderia ser derrotado nem mesmo por uma gangue de bandidos. Como ele ia ao barbeiro todas as manhãs, os bandidos tiveram uma ideia. Enquanto o barbeiro fazia a barba do xerife com uma lâmina bem afiada, os bandidos começaram a atirar como loucos contra a barbearia. Com o susto, o barbeiro cortou de fora a fora o pescoço do xerife.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:8",
+        "card_number": 8,
+        "title": "A Subida",
+        "prompt": "Um homem pagou caro quando decidiu ir ao trabalho com a própria vida.",
+        "solution": "O homem era um mergulhador profissional e estava analisando, nas profundezas, uma canalização ilegal de uma indústria química conhecida. Subitamente, ele ficou com medo de que as substâncias venenosas pudessem lhe causar algum mal. Ao tentar subir rapidamente à superfície, ele entrou em pânico e acabou morrendo por doença de descompressão.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:9",
+        "card_number": 9,
+        "title": "Aplauso",
+        "prompt": "O público aplaudia, ainda que um homem precisasse morrer.",
+        "solution": "O homem era um guitarrista e morreu durante um de seus solos de guitarra. As cordas da guitarra conduziram subitamente uma corrente elétrica fatal. O público pensou que suas convulsões eram apenas parte do show e aplaudiu com emoção.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:10",
+        "card_number": 10,
+        "title": "A Nadadora",
+        "prompt": "Ana foi nadar, ouviu um barulho e se afogou.",
+        "solution": "Ana era uma nadadora cega que nadava todas as noites, por alguns minutos, num grande lago. Para encontrar seu caminho de volta, ela colocava um despertador às margens do lago e o programava para despertar após dez minutos. Certa noite, um bote passou ao longe. Nele, alguém tinha um despertador igual ao que Ana usava para se orientar no lago. Quando ele despertou, ela seguiu o barco, nadando cada vez mais para longe, até que não teve mais forças e se afogou.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:11",
+        "card_number": 11,
+        "title": "O Inseto",
+        "prompt": "Um homem morreu por causa de um macaco, um livro e um inseto.",
+        "solution": "O homem estava embaixo de seu carro tentando consertar um pequeno barulho. Como não era mecânico, ele levou o manual do carro para verificar qual poderia ser o problema. Ao tentar matar uma mosca que o incomodava na leitura, o homem acidentalmente acertou, com o livro, o macaco que sustentava o carro. O homem morreu esmagado pelo carro.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:12",
+        "card_number": 12,
+        "title": "A Fatalidade",
+        "prompt": "Um toque declarou o fim de um homem.",
+        "solution": "O homem era um policial que estava a trabalho com uma unidade especial prestes a atacar um depósito ilegal de armas. Durante a operação, quando seu celular tocou, o fator surpresa já não estava mais ao seu lado. O toque do celular transformou o policial num alvo fácil.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:13",
+        "card_number": 13,
+        "title": "Ar Fresco",
+        "prompt": "Dois homens morreram porque queriam tomar um ar fresco.",
+        "solution": "Em meio à neblina, os dois motoristas tiveram a mesma ideia. Eles queriam tomar um pouco de ar fresco abrindo a janela do carro. Por azar, ambos foram muito infelizes na escolha do momento de botar a cabeça para fora da janela, pois justamente naquela mesma hora eles estavam passando um pelo outro.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:14",
+        "card_number": 14,
+        "title": "O Retorno",
+        "prompt": "Aconteceu um milagre. O coelhinho morto dos Souzas ressurgiu.",
+        "solution": "Dois dias antes, os Souzas tinham enterrado seu coelho morto no quintal. No dia seguinte, o cão do vizinho desenterrou o animal morto e o levou ao seu dono. O dono pensou imediatamente que o cachorro havia matado o pobre coelhinho. Para tentar encobrir a fatalidade, o vizinho decidiu então lavar o animal morto e colocá-lo de volta em sua casinha.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:15",
+        "card_number": 15,
+        "title": "A Senhora de Idade",
+        "prompt": "O fato de um homem ter engolido algo levou uma senhora de idade a ser multada.",
+        "solution": "Na Europa, o homem negro sentou-se em frente à senhora de idade no bonde. A mulher o xingou em voz alta durante toda a viagem, dizendo que ele era um estrangeiro fedorento. O homem manteve a calma. Pouco antes de um fiscal entrar no bonde e chegar até a senhora de idade, o homem pegou o bilhete da mão dela, colocou-o na boca e o engoliu. Como nenhum outro passageiro fez questão de confirmar a história absurda da senhora de idade, o fiscal aplicou-lhe uma multa por viajar sem bilhete.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:16",
+        "card_number": 16,
+        "title": "O Gravador",
+        "prompt": "Quando a polícia ligou um gravador no local do crime, ficou claro que um homem havia sido assassinado.",
+        "solution": "O homem tinha em mãos um revólver e, à primeira vista, parecia um suicídio. Porém, quando a polícia ligou o gravador e ouviu uma mensagem de despedida seguida de um tiro, estava claro que alguém havia rebobinado a gravação para aquele ponto específico e, portanto, não poderia se tratar de um suicídio.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:17",
+        "card_number": 17,
+        "title": "Reconciliação",
+        "prompt": "Eva conseguiu sobreviver por pouco, com um olho roxo e um dente a menos, a uma reconciliação com seu marido.",
+        "solution": "Por causa de uma briga feia com o marido, Eva decidiu sair imediatamente do avião que já estava pronto para decolar. Demorou um pouco até que a tripulação de bordo encontrasse e lhe entregasse a bagagem. Devido ao incidente, a decolagem do avião foi atrasada, e o piloto não conseguiu mais autorização de decolagem durante todo o dia. Como todos os hotéis das redondezas estavam lotados, os passageiros tiveram que passar a noite no aeroporto. Na manhã seguinte, quando os passageiros se dirigiam para o avião, Eva apareceu e decidiu que queria pegar o voo. Ela havia se reconciliado com o marido. Os passageiros então ficaram enfurecidos e atacaram Eva.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:18",
+        "card_number": 18,
+        "title": "Anotações",
+        "prompt": "Pelo fato de um homem não ter anotado algo, outro homem morreu.",
+        "solution": "O homem estava dirigindo bêbado e foi parado por um policial. Por já ser tarde da noite, o policial prendeu o homem numa cela isolada que já não era mais utilizada, mas se esqueceu de anotar esse procedimento. Como o policial viajou de férias na manhã seguinte, seu erro foi verificado apenas dez dias depois, quando chegou à delegacia uma informação de pessoa desaparecida e um colega se lembrou do homem bêbado. Porém, para o prisioneiro não havia mais salvação.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:19",
+        "card_number": 19,
+        "title": "Brincadeira Espinhosa",
+        "prompt": "Numa festa entediante, um dos convidados quis mudar o rumo das coisas. O resultado da empreitada foi horrível para o convidado.",
+        "solution": "O convidado quis engolir vivo um peixe de dez centímetros do aquário do anfitrião. Quando ele colocou o peixe na boca, este abriu sua barbatana dorsal e o convidado se sufocou com o peixe preso na garganta.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:20",
+        "card_number": 20,
+        "title": "Colesterol",
+        "prompt": "Devido a um alto nível de colesterol, um assassinato horrível foi resolvido.",
+        "solution": "Uma mulher matou seu marido porque ele a traíra com outra mulher. Para tentar se desfazer do cadáver, a mulher deu o corpo às piranhas que o marido mantinha em seu aquário. Um vizinho expressou suas suspeitas e, por fim, a polícia acabou investigando também os peixes. O alto nível de colesterol, que afetava o homem há muito tempo, foi transferido para os peixes e acabou condenando a esposa.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:21",
+        "card_number": 21,
+        "title": "O Joelho",
+        "prompt": "Por culpa de seu joelho, uma mulher perdeu um milhão de dólares.",
+        "solution": "A mulher deveria resgatar seu prêmio da loteria em Nova Iorque. Há quase um ano, ela havia comprado um bilhete nas lojas do aeroporto de Nova Iorque, mas encontrou apenas agora o bilhete, dois dias antes do fim do prazo para o resgate. Quando ela tentou fazer o check-in em São Francisco para resgatar o dinheiro em Nova Iorque, os seguranças do aeroporto não a deixaram passar. Ela havia feito uma cirurgia e colocado uma placa de metal no joelho há pouco tempo. O detector de metal soou o alarme, e os seguranças não acreditaram em sua história. Por fim, o avião partiu sem ela, e o bilhete perdeu sua validade.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:22",
+        "card_number": 22,
+        "title": "Saúde",
+        "prompt": "Uma mulher morreu com a saúde perfeita.",
+        "solution": "Em uma consulta de rotina no hospital, a mulher foi diagnosticada com HIV. Para assegurar-se, ela realizou um exame de sangue para uma segunda opinião o mais rapidamente possível. Porém, na consulta seguinte, ela descobriu que sua amostra de sangue havia sido trocada. Ela gozava de uma saúde perfeita. Mas já era tarde, pois o assassino estava à sua espera em frente ao hospital e cumpriu com seu contrato.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:23",
+        "card_number": 23,
+        "title": "Paradoxo",
+        "prompt": "Um senhor de idade pagou por um carro que nem mesmo queria comprar.",
+        "solution": "O filho do senhor de idade estava tentando estacionar sua grande Mercedes, quando um jovem chegou e colocou a vaga bem diante de seu nariz. Com um ar provocador, o jovem comentou: “É preciso ser jovem e rápido.” O senhor de idade nem pensou duas vezes: engatou a ré e arremessou seu carro várias vezes contra o outro carro, até transformá-lo em sucata. Em seguida, ele simplesmente disse ao jovem perplexo: “É preciso ser rico”, e pagou pelo prejuízo com dinheiro vivo.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:24",
+        "card_number": 24,
+        "title": "Falta de Educação",
+        "prompt": "À meia-noite em ponto, uma porta se abriu, e um grito estridente pôde ser ouvido. Alguém morreu de forma sobrenatural.",
+        "solution": "Um vampiro de baixa escolaridade viajou para um lugar próximo ao círculo polar num vagão-dormitório com janelas escurecidas. Quando saiu para procurar por uma vítima de sangue fresco e delicioso, ele deparou-se miseravelmente com a luz do sol da meia-noite.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:25",
+        "card_number": 25,
+        "title": "Inteligente de Morrer",
+        "prompt": "David teve que morrer, pois ficou mais inteligente.",
+        "solution": "David foi considerado culpado de um assassinato e condenado à morte no estado da Virgínia (EUA). Inicialmente, ele não podia ser executado, pois seu QI era de apenas 59. Com o passar do tempo, seu QI aumentou finalmente para 70, e a sentença pôde ser cumprida. Os psicólogos atribuíram esse aumento ao contato frequente de David com seu advogado.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:26",
+        "card_number": 26,
+        "title": "O Chamado",
+        "prompt": "Apesar de Antônia não ter dito uma palavra, ela pôde finalmente dormir após um telefonema.",
+        "solution": "O vizinho de quarto de Antônia, no hotel, roncava tão alto que ela precisou acordá-lo no meio da noite. Ela telefonou para ele e, depois que ele acordou com o toque do telefone, ela pôde finalmente dormir sem maiores incômodos.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:27",
+        "card_number": 27,
+        "title": "O Drama",
+        "prompt": "Um conflito dramático destruiu um quarto da humanidade.",
+        "solution": "Quando Caim matou Abel, um quarto da humanidade morreu. Os dois eram os únicos filhos de Adão e Eva.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:28",
+        "card_number": 28,
+        "title": "O Gato",
+        "prompt": "Um gato morreu porque uma senhora de idade quis ajudar.",
+        "solution": "O gato caiu na banheira e ficou todo encharcado. A senhora de idade quis ajudar e o colocou no micro-ondas para secar.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:29",
+        "card_number": 29,
+        "title": "Picadas",
+        "prompt": "Um homem ficou completamente chocado, pois as picadas eram piores do que ele imaginava.",
+        "solution": "O homem havia passado as férias na África e acabou levando várias picadas. De volta em casa, as picadas começaram a inchar, e ele passou a tratá-las com cremes de todos os tipos possíveis. Certa manhã, quando ele se olhou no espelho e apalpou as picadas inchadas, vários vermes saíram de dentro delas.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:30",
+        "card_number": 30,
+        "title": "Água Curadora",
+        "prompt": "Após um homem colocar seu dedo ensanguentado alguns segundos sob a água, o corte já não podia mais ser visto.",
+        "solution": "O homem havia se cortado na floresta com uma planta desconhecida. Quando ele colocou o dedo ensanguentado na água do rio para aliviar a dor, as piranhas famintas devoraram toda a carne de toda a mão, deixando apenas os ossos à vista. O corte original já não podia mais ser visto.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:31",
+        "card_number": 31,
+        "title": "O Infarto",
+        "prompt": "Quando uma mão se moveu, um homem ficou tão apavorado que chegou a ter um infarto cardíaco.",
+        "solution": "O homem havia trabalhado vários anos como motorista de carro fúnebre. Como a empresa em que trabalhava faliu, ele reiniciou sua carreira como motorista de táxi. Em sua primeira corrida, o cliente havia ficado a viagem inteira sem falar uma palavra e, quando o motorista sentiu a mão no ombro e ouviu o pedido para que parasse o táxi, o susto foi tão grande que quem parou foi o seu coração.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:32",
+        "card_number": 32,
+        "title": "Congelada",
+        "prompt": "Em meio a um pequeno bosque, uma jovem estava suspensa e congelada.",
+        "solution": "A jovem estava andando de paraglider. No mesmo dia, ela havia se deparado com uma tempestade de gelo. A mudança térmica foi tão brusca que ela foi sugada como um grão de poeira por uma nuvem a vinte quilômetros de altitude e novamente ejetada para o chão.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:33",
+        "card_number": 33,
+        "title": "O Mar",
+        "prompt": "Nas proximidades de um recife de corais apareceu um homem juntamente com um cão, ambos mortos.",
+        "solution": "O homem quis pescar nos recifes com dinamite. Quando ele arremessou a banana de dinamite na água, o cachorro veio por trás e pulou para pegar o bastão. Quando o cão voltou para o barco com o explosivo na boca, este explodiu e matou ambos.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:34",
+        "card_number": 34,
+        "title": "A Pane",
+        "prompt": "Quando uma mulher foi procurar refúgio na casa de um agricultor à noite, após uma pane, ela quase morreu.",
+        "solution": "A mulher negra buscava refúgio por uma noite, pois estava numa autoestrada sem fim nos EUA quando teve uma pane no motor de seu carro, de modo que certamente não conseguiria ir mais adiante naquele momento. Quando ela foi para a cama, uma porta do armário se abriu ao acaso. A mulher se apavorou quando viu uma roupa do Ku-Klux-Klan pendurada na porta. A mulher fugiu imediatamente pela janela.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:35",
+        "card_number": 35,
+        "title": "A Porta",
+        "prompt": "Quando uma mulher abriu uma porta, ela soube imediatamente quem havia matado seu marido.",
+        "solution": "Na metade do século XVIII, havia um carrasco em todas as cidades. Quando a mulher (que vivia nessa época) foi pela primeira vez na casa de seu novo pretendente, ela encontrou atrás de uma porta de armário um capuz de carrasco. Esse mesmo capuz fora usado pelo carrasco que enforcara seu marido um ano antes.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:36",
+        "card_number": 36,
+        "title": "Buraco na Cabeça",
+        "prompt": "Dois homens estão deitados no chão, cada um com um buraco na cabeça. Um deles ainda segura um revólver em mãos.",
+        "solution": "Os dois homens eram exploradores polares e estavam em uma caverna de gelo. Durante uma discussão, um deles disparou o revólver e atingiu o outro na cabeça. O estrondo soltou uma grande estalactite de gelo do teto, que perfurou a cabeça do atirador.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:37",
+        "card_number": 37,
+        "title": "Sob as Palmeiras",
+        "prompt": "O sonho de um homem era viver sob as palmeiras. Infelizmente, ele se esqueceu do gato.",
+        "solution": "O homem havia se casado com uma mulher rica. Porém, a lua de mel não foi nada do que ele havia planejado, pois ele queria o dinheiro dela para viver sem preocupações sob as palmeiras. Quando ele finalmente partiu para o ato e cimentou sua esposa junto com o gato no porão, parecia que tudo estava dando certo. Quando a polícia fez uma busca minuciosa na casa, a parede miou. O gato ainda havia sobrevivido, e o assassino acabou atrás das grades pelo resto de sua vida.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:38",
+        "card_number": 38,
+        "title": "O Chefe Terrível",
+        "prompt": "Um homem foi despedido por ter ligado de manhã para o chefe para contar algo importante.",
+        "solution": "O homem era vigia noturno. Ele havia sonhado que seu chefe iria morrer num acidente de carro na manhã do dia seguinte. O chefe seguiu o conselho e foi de bicicleta, mas também enviou seu motorista com o carro na frente. De fato, aconteceu um acidente horrível, no qual o motorista morreu. Em seguida, o chefe despediu o vigia noturno, pois este havia dormido no trabalho.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:39",
+        "card_number": 39,
+        "title": "O Shopping Center",
+        "prompt": "Uma mulher foi para um shopping center. Logo em seguida, sua casa foi completamente revirada.",
+        "solution": "A mulher teve que ir duas vezes ao shopping no mesmo dia. Na primeira visita, ela precisou ir ao banheiro durante as compras. Lá, sua bolsa foi roubada pela fresta sob a porta do banheiro. Por sorte, a mulher havia deixado uma cópia da chave com sua vizinha, então ela ainda podia entrar em casa. Logo depois, ela recebeu uma ligação do shopping: sua bolsa fora recuperada juntamente com o conteúdo. Infelizmente, a ligação era falsa. Quando ela perguntou no shopping center, ninguém estava sabendo de nada. Ao voltar para casa, ela percebeu que o apartamento havia sido revirado — trabalho completo!",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:40",
+        "card_number": 40,
+        "title": "Fora de Serviço 2",
+        "prompt": "Fátima chega ao trabalho e encontra o elevador fora de serviço. Naquela noite, ela presencia um genocídio.",
+        "solution": "Fátima trabalhava em um laboratório no subterrâneo, onde conduzia uma pesquisa de alta periculosidade, com colônias de bactérias mutantes vivas dentro de órgãos humanos. O controle de temperatura do ambiente da pesquisa era bem rigoroso, e, sem o elevador, Fátima não conseguiu acessar as salas a tempo de regulá-lo. As milhares de colônias de bactérias morreram com o passar das horas.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:41",
+        "card_number": 41,
+        "title": "O Pulo",
+        "prompt": "Um homem deu um pulo para as profundezas. Após algumas horas, ele estava morto.",
+        "solution": "O homem era novato numa plataforma de petróleo e quis tomar um banho de mar. Para tal, ele pulou da plataforma. Quando percebeu que não havia nenhuma possibilidade de subir de volta, já era tarde.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:42",
+        "card_number": 42,
+        "title": "O Cego",
+        "prompt": "Um cego correndo sem dificuldades em meio aos escombros poupou a vida de uma mulher.",
+        "solution": "Numa cidade bombardeada, o cego tateava em meio aos escombros carregando uma carta. A mulher prestativa se ofereceu para levar a carta ao seu destino. Quando ela olhou novamente para o cego, este já estava correndo para longe, sem nenhum problema. Sentindo-se enganada, ela se dirigiu à polícia, que encontrou um grande armazém de carne no endereço indicado. As análises revelaram que se tratava de carne humana. Com isso, o conteúdo da carta fazia todo sentido: “O portador desta carta é a minha última entrega.”",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:43",
+        "card_number": 43,
+        "title": "O Atalho",
+        "prompt": "Um homem pegou um atalho e morreu.",
+        "solution": "O homem bêbado quis encurtar sua volta para casa passando pelo cemitério. Como estava chovendo, ele não percebeu uma sepultura recém-aberta e caiu dentro dela. Logo ele ouviu uma voz ao seu lado: “Você não vai sair vivo desta.” Com o susto, ele teve um infarto. Um pouco antes, outro homem havia caído no mesmo túmulo e já havia tentado sair de todas as formas possíveis, sem sucesso.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:44",
+        "card_number": 44,
+        "title": "O Telefone",
+        "prompt": "Uma mulher morreu porque tentou pegar o telefone durante a madrugada.",
+        "solution": "A mulher estava deitada na cama, completamente bêbada, quando recebeu uma ligação a altas horas. Em sua tentativa de pegar o telefone, ela pegou sem querer o revólver, que estava bem ao lado do telefone, sobre a mesa. Houve um disparo acidental que a acertou fatalmente.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:45",
+        "card_number": 45,
+        "title": "Muito Dinheiro",
+        "prompt": "Uma mulher achou mil reais em um livro e suicidou-se desesperadamente.",
+        "solution": "A mulher, que era escritora, havia publicado seu primeiro livro um ano atrás e o doou à biblioteca pública. Ela deixou entre as páginas um prêmio de mil reais para o seu primeiro leitor. Um ano mais tarde, ela pegou o livro na prateleira e encontrou os seus próprios mil reais dentro dele. Estava claro que ninguém havia se interessado pelo livro, e, no desespero, ela tomou uma overdose de pílulas para dormir.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:46",
+        "card_number": 46,
+        "title": "Morte ao Pressionar um Botão",
+        "prompt": "Uma mulher pressionou um botão. Por causa disso, alguém perdeu a vida de forma trágica.",
+        "solution": "Durante uma apresentação de circo, o engolidor de espadas pediu a uma mulher na plateia que retirasse de sua garganta o guarda-chuva que ele havia engolido. Com esse novo número, o engolidor de espadas queria ficar famoso. Porém, ao tentar retirar o guarda-chuva, a mulher pressionou sem querer o botão de abrir. O engolidor de espadas sofreu uma horrível asfixia.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:47",
+        "card_number": 47,
+        "title": "A Perseguição",
+        "prompt": "Numa perseguição implacável, um homem estava entre uma viatura de polícia e o caminhão dos bombeiros. Subitamente, a caçada teve um fim.",
+        "solution": "O homem estava sentado num carrossel infantil entre seus filhos.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:48",
+        "card_number": 48,
+        "title": "Burrice",
+        "prompt": "Um homem estava sentado num barco. Ao seu lado estava um homem morto. Nenhum dos dois era muito inteligente.",
+        "solution": "Os dois homens saíram de barco para praticar pesca elétrica num lago. Um deles resolveu mijar na água no momento em que o outro havia acabado de colocar o equipamento na água e ligar a corrente elétrica.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:49",
+        "card_number": 49,
+        "title": "Morte Lenta",
+        "prompt": "Um homem não tinha nenhum problema de saúde. Ainda assim, certo dia ele pereceu em plena luz do dia.",
+        "solution": "O homem era um boneco de neve exposto ao sol da primavera.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444:50",
+        "card_number": 50,
+        "title": "O Transporte",
+        "prompt": "Dois homens não conseguiram transportar a mercadoria roubada para fora do canteiro de obras.",
+        "solution": "Os dois homens não haviam pensado que os valiosos fios de cobre, que eles queriam roubar, já estavam eletrificados. Quando eles tocaram nos fios, já era tarde — eram cabos de alta tensão.",
+        "front_color": "#e8e3d1",
+        "back_color": "#171313"
+      }
+    ]
+  },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "title": "O Último Detalhe",
+    "description": "Cinquenta histórias originais em que uma pista discreta separa a explicação óbvia da verdade.",
+    "category": "Mistério",
+    "age_rating": 16,
+    "cover_url": "/covers/o-ultimo-detalhe.png",
+    "card_front_color": "#e7dfcf",
+    "card_back_color": "#20343a",
+    "cards": [
+      {
+        "id": "55555555-5555-4555-8555-555555555555:1",
+        "card_number": 1,
+        "title": "A Última Nota",
+        "prompt": "Um pianista errou uma única nota durante um concerto. Na mesma hora, um desconhecido morreu a quilômetros dali.",
+        "solution": "O concerto era transmitido pelo rádio, e a nota errada era um sinal combinado por uma quadrilha. Ao ouvi-la, um comparsa executou o refém que mantinha em cativeiro. O pianista não havia errado: fora obrigado a transmitir a ordem.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:2",
+        "card_number": 2,
+        "title": "O Brinde Particular",
+        "prompt": "Todos beberam da mesma garrafa. Apenas o aniversariante morreu envenenado.",
+        "solution": "O veneno não estava na bebida. Antes da festa, o assassino passou uma substância tóxica somente na borda da taça marcada para o aniversariante. A garrafa e o restante das bebidas estavam limpos.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:3",
+        "card_number": 3,
+        "title": "Neve em Julho",
+        "prompt": "Em pleno verão, um homem foi encontrado morto e coberto de gelo no centro da cidade. Não havia neve nem câmara frigorífica no local.",
+        "solution": "Ele havia entrado escondido num caminhão refrigerado para roubar a carga. A porta se fechou e ele morreu durante a viagem. Ao perceber o corpo, o motorista o abandonou na rua ainda coberto pelo gelo formado dentro do veículo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:4",
+        "card_number": 4,
+        "title": "Quatro Minutos",
+        "prompt": "Um recibo de estacionamento de apenas quatro minutos destruiu o álibi perfeito de um assassino.",
+        "solution": "Ele afirmava que seu carro permanecera em casa durante toda a noite. O recibo, encontrado no veículo, fora emitido num estacionamento ao lado da casa da vítima poucos minutos depois da morte. O tempo curto indicava apenas a parada necessária para abandonar a arma.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:5",
+        "card_number": 5,
+        "title": "A Palavra a Mais",
+        "prompt": "Uma atriz acrescentou uma palavra à sua fala e matou um homem que não estava no palco.",
+        "solution": "A equipe usava a última palavra de cada fala como sinal para mover o cenário. Ao improvisar, a atriz antecipou o comando que liberava um pesado contrapeso. Um técnico ainda trabalhava embaixo dele e foi atingido.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:6",
+        "card_number": 6,
+        "title": "A Cadeira 18",
+        "prompt": "Uma mulher trocou de lugar com uma desconhecida durante o jantar. Antes da sobremesa, a desconhecida estava morta.",
+        "solution": "Um atirador observava o salão de longe e recebera apenas duas referências sobre o alvo: a cadeira 18 e um casaco amarelo. A verdadeira vítima emprestou o casaco à mulher que aceitou trocar de lugar, fazendo com que o assassino matasse a pessoa errada.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:7",
+        "card_number": 7,
+        "title": "O Jantar Frio",
+        "prompt": "Uma família reclamou porque o jantar chegou completamente frio. Minutos depois, todos agradeceram ao entregador por estarem vivos.",
+        "solution": "Havia um vazamento de gás na cozinha. Como a comida chegou fria, alguém foi até o fogão para aquecê-la e sentiu o cheiro antes de acender a chama. Se a refeição estivesse quente, a família teria permanecido na sala até que uma faísca provocasse uma explosão.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:8",
+        "card_number": 8,
+        "title": "A Ligação Muda",
+        "prompt": "Uma mulher telefonou para a polícia, não disse uma palavra e desligou. Mesmo assim, os agentes descobriram onde ela estava presa.",
+        "solution": "Durante a chamada, um relógio de igreja tocou ao fundo e, logo depois, passou um trem de carga apitando. A polícia comparou os horários e procurou os poucos prédios próximos tanto da linha férrea quanto daquela igreja. Encontrou a mulher num depósito antes que o sequestrador voltasse.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:9",
+        "card_number": 9,
+        "title": "Todos os Verdes",
+        "prompt": "Um motorista parou diante de três sinais verdes e chamou a polícia. Os agentes agradeceram por ele não ter seguido viagem.",
+        "solution": "Ele trabalhava na manutenção dos semáforos e reconheceu a sequência produzida por um transmissor de prioridade usado em ambulâncias. Nenhuma emergência estava registrada naquela rota. A polícia interceptou adiante criminosos que haviam roubado o aparelho para abrir caminho durante uma fuga.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:10",
+        "card_number": 10,
+        "title": "O Sexto Dedo",
+        "prompt": "Uma mão com seis dedos convenceu a polícia de que o homem dado como morto ainda estava vivo.",
+        "solution": "O corpo estava carbonizado e vestia as roupas do desaparecido, por isso a família o reconheceu. Contudo, uma das mãos tinha seis dedos, enquanto o suposto morto nascera com cinco. Ele usara o cadáver de outra pessoa para simular a própria morte e fugir com o dinheiro do seguro.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:11",
+        "card_number": 11,
+        "title": "O Bilhete de Volta",
+        "prompt": "Um simples bilhete de volta fez a polícia desconfiar de um aparente suicídio.",
+        "solution": "O homem fora encontrado depois de cair de um mirante durante uma viagem planejada havia meses. No bolso estavam o bilhete de volta, remédios suficientes para toda a semana seguinte e um presente que ele pretendia entregar ao filho. Nada isoladamente provava um crime, mas o conjunto levou à busca por sinais de luta e à descoberta de que ele fora empurrado.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:12",
+        "card_number": 12,
+        "title": "O Bolo Intacto",
+        "prompt": "O bolo de aniversário permaneceu intacto, mas o homem escondido com ele morreu antes da surpresa.",
+        "solution": "Para criar fumaça quando o bolo aparecesse, os amigos colocaram grande quantidade de gelo seco na caixa. O aniversariante entrou numa pequena despensa para esperar o sinal, levando o bolo consigo. O dióxido de carbono liberado ocupou o ambiente sem ventilação e ele perdeu a consciência.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:13",
+        "card_number": 13,
+        "title": "A Voz do Neto",
+        "prompt": "Uma senhora abriu a porta ao ouvir a voz do neto. O neto estava em outro país, e ela nunca mais voltou a fechar a porta.",
+        "solution": "Um criminoso havia extraído a voz do rapaz de vídeos públicos e montado um pedido de ajuda. Reproduziu a gravação diante da fechadura inteligente, configurada para reconhecer a voz da família. Quando a porta abriu, ele entrou e matou a moradora.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:14",
+        "card_number": 14,
+        "title": "O Quarto Aconchegante",
+        "prompt": "Durante uma nevasca, três viajantes recusaram o único quarto quente do abrigo. Essa decisão salvou suas vidas.",
+        "solution": "Aquecido por um gerador portátil instalado do lado de dentro, o quarto parecia perfeito. Um dos viajantes percebeu que a chama de seu isqueiro ficou fraca e sentiu dor de cabeça, sinais de pouco oxigênio e monóxido de carbono. Eles desligaram o gerador e dormiram no cômodo frio e ventilado.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:15",
+        "card_number": 15,
+        "title": "Sal nos Sapatos",
+        "prompt": "Alguns grãos de sal nos sapatos de um morto provaram que ele não havia morrido na praia onde foi encontrado.",
+        "solution": "O sal era grosso, misturado com serragem e um produto anticongelante usado no piso de câmaras frigoríficas. A vítima trabalhava num frigorífico, onde fora assassinada. O criminoso levou o corpo até a praia esperando que o sal parecesse ter vindo do mar.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:16",
+        "card_number": 16,
+        "title": "O Reflexo Atrasado",
+        "prompt": "Um homem parou diante de um espelho. Quando seu reflexo continuou caminhando, ele chamou a polícia.",
+        "solution": "O homem procurava o irmão gêmeo desaparecido. Aquilo não era um espelho, mas um vidro espelhado diante de um cômodo secreto e à prova de som. Do outro lado estava seu irmão, que não conseguia vê-lo e continuou andando. A semelhança entre os dois criara por um instante a ilusão de um reflexo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:17",
+        "card_number": 17,
+        "title": "O Morto Atrasado",
+        "prompt": "O bilhete de um passageiro foi perfurado meia hora depois de sua morte. O detalhe revelou o assassino.",
+        "solution": "O corpo viajava sentado num trem noturno, disfarçado com chapéu e casaco. Somente o funcionário responsável pela inspeção poderia perfurar o bilhete naquele horário sem chamar atenção. Ele havia matado o passageiro, acomodado o cadáver e validado o bilhete para fingir que o homem ainda estava vivo durante a viagem.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:18",
+        "card_number": 18,
+        "title": "O Guarda-Chuva Vermelho",
+        "prompt": "Um guarda-chuva vermelho molhado foi suficiente para desmentir um funcionário que jurava não ter saído do escritório.",
+        "solution": "A chuva começou e terminou durante o período em que ocorreu o crime, a várias quadras dali. Todos os outros guarda-chuvas do escritório estavam secos desde a manhã. O dele ainda pingava, mostrando que havia acabado de voltar da rua.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:19",
+        "card_number": 19,
+        "title": "A Arma Vazia",
+        "prompt": "Um homem apontou uma arma sem projétil, apertou o gatilho e matou a pessoa à sua frente.",
+        "solution": "A arma de cena estava carregada apenas com um cartucho de festim. Porém, foi disparada encostada na cabeça da vítima. A pressão dos gases e o material que vedava o cartucho foram suficientes para causar o ferimento fatal.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:20",
+        "card_number": 20,
+        "title": "O Dente Perfeito",
+        "prompt": "Um único dente perfeito mostrou que o cadáver fora vestido com as roupas de outra pessoa.",
+        "solution": "A vítima que todos procuravam possuía um implante dentário recente, com número de série registrado. O corpo tinha um dente natural no mesmo lugar. O assassino trocara as roupas e os documentos para atrasar a identificação, mas não podia trocar a arcada dentária.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:21",
+        "card_number": 21,
+        "title": "O Gole Apressado",
+        "prompt": "Cinco pessoas beberam o mesmo ponche. A que bebeu mais e mais depressa foi a única que sobreviveu.",
+        "solution": "O veneno estava nos cubos de gelo, não no ponche. A sobrevivente esvaziou o copo antes que o gelo derretesse. As outras beberam devagar e receberam doses cada vez maiores à medida que os cubos contaminados se dissolviam.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:22",
+        "card_number": 22,
+        "title": "A Porta Aberta",
+        "prompt": "Um funcionário foi repreendido por deixar aberta a porta mais importante da fábrica. Horas depois, aquela porta aberta salvou toda a equipe.",
+        "solution": "Era a porta de uma câmara de congelamento cuja trava externa estava defeituosa. Durante uma queda de energia, vários trabalhadores ficaram no interior e o mecanismo de emergência também falhou. A cunha deixada pelo funcionário impediu que a porta fechasse e todos conseguiram sair.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:23",
+        "card_number": 23,
+        "title": "O Cofre Aberto",
+        "prompt": "Um ladrão abriu um cofre sem tocar na porta, no teclado ou na fechadura. Isso revelou que ele trabalhava no prédio.",
+        "solution": "O cofre possuía uma abertura automática programada para alguns segundos durante a troca de turno, permitindo a conferência do caixa. O ladrão apenas esperou o momento exato. A informação não era pública e reduziu os suspeitos aos funcionários que conheciam a rotina.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:24",
+        "card_number": 24,
+        "title": "O Andar Inexistente",
+        "prompt": "Um botão aceso para um andar que não existia levou os bombeiros a encontrar três pessoas desaparecidas.",
+        "solution": "Entre dois pavimentos do edifício havia um antigo mezanino de manutenção, retirado das plantas abertas ao público. Os sequestradores o usavam como esconderijo. Uma vítima alcançou a fiação do elevador e fez acender no painel a posição intermediária, chamando a atenção da equipe.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:25",
+        "card_number": 25,
+        "title": "O Nome Errado",
+        "prompt": "Ao corrigir educadamente o nome da vítima, um repórter revelou que era o assassino.",
+        "solution": "A polícia divulgara de propósito um sobrenome escrito errado. A grafia correta constava apenas de uma carta encontrada no bolso do morto e ainda não revelada. O repórter não conhecia a vítima, portanto só poderia saber da correção por ter visto a carta na cena do crime.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:26",
+        "card_number": 26,
+        "title": "Palmas no Momento Certo",
+        "prompt": "Mil pessoas viram um homem atirar em outro e aplaudiram. Só perceberam o assassinato quando a cortina voltou a abrir.",
+        "solution": "O disparo fazia parte de um duelo encenado, e o assassino substituíra um cartucho de festim por munição real. A vítima caiu exatamente como nos ensaios, no instante da salva de palmas. O público interpretou tudo como parte do espetáculo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:27",
+        "card_number": 27,
+        "title": "O Homem sem Pulso",
+        "prompt": "Uma assassina tocou o pulso de um homem, concluiu que ele estava morto e foi embora. Minutos depois, ele chamou a polícia.",
+        "solution": "Ela verificou o braço esquerdo, que era uma prótese muito realista. O homem permaneceu imóvel e prendeu a respiração até que a agressora saísse. O pulso verdadeiro continuava batendo no outro braço.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:28",
+        "card_number": 28,
+        "title": "O Ferrolho",
+        "prompt": "Uma sala foi encontrada com o ferrolho passado por dentro. Mesmo assim, o assassino havia saído pela única porta.",
+        "solution": "Depois de fechar a porta, o assassino encostou um ímã muito forte ao lado de fora e o arrastou pela madeira. O ferrolho era de ferro e acompanhou o movimento até entrar no encaixe. A porta ficou trancada por dentro sem que ninguém permanecesse na sala.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:29",
+        "card_number": 29,
+        "title": "A Fita Vermelha",
+        "prompt": "Uma fita vermelha indicava o caminho mais seguro. Ainda assim, um alpinista morreu por confiar nela.",
+        "solution": "A fita marcava a trilha, mas não fazia parte do equipamento de segurança. Na neblina, ele a confundiu com uma fita de ancoragem, prendeu nela o mosquetão e se apoiou com todo o peso. O marcador se rompeu e ele caiu.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:30",
+        "card_number": 30,
+        "title": "A Terceira Vela",
+        "prompt": "Quando a terceira vela se apagou, os exploradores souberam que o amigo no fundo da caverna já não podia estar vivo.",
+        "solution": "Eles colocavam velas em diferentes alturas enquanto desciam. O dióxido de carbono se acumulava junto ao chão e apagava primeiro as chamas mais baixas. A terceira indicava que o gás já alcançara uma concentração incompatível com a respiração na parte ainda mais profunda onde o amigo estava.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:31",
+        "card_number": 31,
+        "title": "A Casa Mais Baixa",
+        "prompt": "Um vizinho percebeu que uma casa estava alguns centímetros mais baixa e mandou todos saírem. Pouco depois, ela desapareceu.",
+        "solution": "O terreno ficava sobre antigas galerias de mineração. A diferença entre a casa e o muro mostrava que o solo começara a ceder, embora não houvesse rachaduras visíveis do lado de dentro. Após a evacuação, o piso desabou numa cavidade subterrânea.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:32",
+        "card_number": 32,
+        "title": "O Pedido Repetido",
+        "prompt": "Uma cliente pediu açúcar duas vezes. O garçom ignorou o pedido e chamou a polícia.",
+        "solution": "Ela frequentava o café diariamente, era diabética e sempre recusava açúcar. Também combinara com os funcionários que um pedido repetido significaria perigo. O homem sentado ao lado a obrigava a agir naturalmente enquanto aguardava uma transferência bancária.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:33",
+        "card_number": 33,
+        "title": "A Luva Limpa",
+        "prompt": "Depois de um incêndio, o único bombeiro com uma luva limpa tornou-se o principal suspeito.",
+        "solution": "Ele era um funcionário disfarçado com uniforme de emergência, não um bombeiro. Usara uma das luvas para transportar o recipiente com acelerante e a descartara antes de provocar o fogo. Na fuga, vestiu uma luva nova no lugar, enquanto todos os verdadeiros bombeiros estavam cobertos de fuligem.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:34",
+        "card_number": 34,
+        "title": "O Elevador Lotado",
+        "prompt": "O excesso de pessoas num elevador impediu uma tragédia, embora ninguém tivesse saído dele.",
+        "solution": "O sensor de sobrecarga manteve as portas abertas e impediu a partida. Durante a espera, um passageiro ouviu fios se rompendo acima da cabine e acionou a emergência. A manutenção encontrou o cabo principal quase cortado; uma viagem teria provocado a queda.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:35",
+        "card_number": 35,
+        "title": "A Moeda Teimosa",
+        "prompt": "Uma moeda que não permanecia em pé fez um mecânico desligar a fábrica inteira e salvar um colega.",
+        "solution": "A máquina diante dele parecia desligada, mas a moeda caía sempre na mesma direção por causa de uma vibração quase imperceptível. O motor ainda funcionava atrás da carenagem. Um colega estava preso no mecanismo e seria esmagado quando a próxima etapa automática começasse.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:36",
+        "card_number": 36,
+        "title": "O Casaco Pesado",
+        "prompt": "Um ladrão chegou vivo à margem do rio, mas morreu porque se recusou a tirar o casaco.",
+        "solution": "Os bolsos estavam cheios de moedas de ouro roubadas. Ao entrar na água para escapar da polícia, ele poderia ter abandonado o casaco e nadado. Preferiu não perder o saque; o peso o arrastou para o fundo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:37",
+        "card_number": 37,
+        "title": "O Beijo no Vidro",
+        "prompt": "Uma marca de boca num vidro embaçado fez um médico retirar uma mulher do necrotério.",
+        "solution": "A porta interna da gaveta refrigerada tinha uma pequena placa de vidro. A mulher fora declarada morta por engano e recuperou a consciência já no frio. Sua respiração embaçou o vidro e, ao aproximar o rosto para pedir ajuda, ela deixou a marca que o médico percebeu durante a inspeção.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:38",
+        "card_number": 38,
+        "title": "A Testemunha Morta",
+        "prompt": "Uma mulher morta foi a única testemunha capaz de condenar o homem que a abandonou.",
+        "solution": "A câmera do painel de seu carro continuou gravando depois da colisão. O vídeo mostrou o outro motorista retirando a placa do próprio veículo e movendo o carro da vítima para simular uma saída de pista. A gravação se tornou o depoimento que ela já não podia dar.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:39",
+        "card_number": 39,
+        "title": "O Caminho Longo",
+        "prompt": "Um entregador abandonou o caminho mais curto, chegou atrasado e recebeu uma recompensa por isso.",
+        "solution": "Ao se aproximar do túnel usado como atalho, viu pássaros mortos perto da entrada e nenhum veículo saindo do outro lado. Suspeitou de gás acumulado, bloqueou a via e chamou os bombeiros. Sua demora impediu que outros motoristas entrassem no túnel contaminado.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:40",
+        "card_number": 40,
+        "title": "O Sorvete Torto",
+        "prompt": "O sorvete estava duro e gelado. Mesmo assim, uma criança percebeu que toda a comida do congelador precisava ser descartada.",
+        "solution": "O pote havia congelado inclinado, com o conteúdo acumulado num lado e marcas de vazamento sob a tampa. Isso mostrava que o sorvete derretera completamente durante uma longa queda de energia e depois congelara de novo. Os outros alimentos também haviam descongelado e poderiam estar estragados, embora parecessem normais.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:41",
+        "card_number": 41,
+        "title": "O Telegrama Vazio",
+        "prompt": "Uma folha sem nenhuma palavra revelou onde um espião escondia suas mensagens.",
+        "solution": "A folha estivera embaixo do papel no qual a mensagem fora escrita. A pressão da caneta deixara sulcos invisíveis. Ao iluminar a página de lado, os investigadores leram as marcas e descobriram o endereço do esconderijo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:42",
+        "card_number": 42,
+        "title": "A Lâmpada Nova",
+        "prompt": "Uma mulher cega tocou uma lâmpada funcionando e soube que alguém invadira sua casa.",
+        "solution": "Como não precisava de iluminação, ela havia retirado todas as lâmpadas antes de viajar. O invasor instalou uma para procurar objetos no escuro e esqueceu de levá-la embora. Ao sentir o calor do vidro, a moradora saiu sem tocar em mais nada e chamou a polícia.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:43",
+        "card_number": 43,
+        "title": "A Menina na Janela",
+        "prompt": "Uma fotografia anunciando uma casa vazia levou a polícia até uma criança desaparecida.",
+        "solution": "Na imagem publicada pela imobiliária, uma pequena mão aparecia entre a cortina e o vidro de um quarto que deveria estar vazio. A fotografia fora feita depois do desaparecimento. A polícia entrou no imóvel e encontrou a menina escondida num cômodo trancado pelo sequestrador.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:44",
+        "card_number": 44,
+        "title": "O Chão Seco",
+        "prompt": "Os sprinklers encharcaram um escritório inteiro. A área seca sob um cadáver revelou que ele fora assassinado em outro lugar.",
+        "solution": "A água cobria o piso, mas sob o corpo o carpete estava completamente seco. Se ele já estivesse caído quando os sprinklers dispararam, a água teria escorrido ao redor e molhado parte daquela área. O assassino colocou o corpo ali somente depois que o sistema parou.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:45",
+        "card_number": 45,
+        "title": "O Quadro Perfeito",
+        "prompt": "Um falsificador foi preso porque copiou perfeitamente até o menor risco de uma pintura.",
+        "solution": "Ele dizia ter produzido a cópia muitos anos antes. Contudo, o risco original surgira havia apenas uma semana, durante o transporte para uma exposição. Ao reproduzir também o defeito recente, mostrou que fizera a cópia depois do roubo.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:46",
+        "card_number": 46,
+        "title": "As Unhas Limpas",
+        "prompt": "Um jardineiro foi encontrado morto e coberto de terra. Suas unhas limpas provaram que a cena havia sido montada.",
+        "solution": "As ferramentas e as roupas sugeriam que ele cavava quando sofreu um acidente. Um jardineiro que trabalhasse naquela terra úmida teria sujeira sob as unhas, mesmo usando luvas gastas. A vítima fora morta dentro de casa, vestida pelo criminoso e levada ao jardim.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:47",
+        "card_number": 47,
+        "title": "O Rádio Desligado",
+        "prompt": "Um homem afirmou ter ouvido com a vítima a notícia das onze. O rádio desligado não foi o que o denunciou.",
+        "solution": "Naquela noite, uma falha na emissora interrompeu a transmissão antes do noticiário. A notícia que ele descreveu só foi ao ar na manhã seguinte. Ele inventara o momento em que estivera com a vítima e conhecia o conteúdo porque já sabia o que acontecera.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:48",
+        "card_number": 48,
+        "title": "A Temperatura Errada",
+        "prompt": "O corpo estava frio e o quarto também. Mesmo assim, a temperatura provou que a vítima fora levada até lá.",
+        "solution": "O quarto permanecera abaixo de zero por muitas horas, mas o centro do corpo ainda estava relativamente quente. A vítima não poderia ter passado ali todo o período alegado pelo suspeito. Fora morta pouco antes em outro local e colocada no ambiente frio para confundir a estimativa da hora da morte.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:49",
+        "card_number": 49,
+        "title": "O Mergulhador Seco",
+        "prompt": "Um mergulhador foi encontrado morto com o traje completamente seco. Ele não chegou perto da água.",
+        "solution": "Antes da expedição, ele testou num depósito o equipamento de respiração que usaria no dia seguinte. Um cilindro fora rotulado incorretamente e continha nitrogênio puro, sem oxigênio. Ele perdeu a consciência durante o teste e morreu sem perceber que estava respirando o gás errado.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555:50",
+        "card_number": 50,
+        "title": "O Último Detalhe",
+        "prompt": "Ao dizer que o cachecol da vítima era verde, um homem solucionou o crime — e foi preso por cometê-lo.",
+        "solution": "As únicas imagens divulgadas pela polícia eram em preto e branco, e nenhuma testemunha vira o corpo de perto. O cachecol realmente era verde, mas essa informação havia sido mantida em segredo. Ao corrigi-la espontaneamente durante a entrevista, o assassino revelou que estivera diante da vítima.",
+        "front_color": "#e7dfcf",
+        "back_color": "#20343a"
+      }
+    ]
+  }
+]
